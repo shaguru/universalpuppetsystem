@@ -1,0 +1,182 @@
+{
+  "base": "01_thuy_tinh",
+  "name": "Lotus",
+  "parts": {
+    "arm": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "10_son_tinh",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "back_acc": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "brow": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "02_my_nuong",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "eye": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "08_au_co",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "eyewear": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "mla_14_mai_ho",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "foot": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "01_thuy_tinh",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "hair_back": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "hair_front": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "02_my_nuong",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "hand": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "02_my_nuong",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "head_base": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "02_my_nuong",
+      "tint": 25,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "headgear": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "hip": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "01_thuy_tinh",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "leg": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "01_thuy_tinh",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "mouth": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "01_thuy_tinh",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "prop": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "02_my_nuong",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    },
+    "torso": {
+      "color": "#dd7354",
+      "height": 100,
+      "light": 0,
+      "shade": 0,
+      "source": "01_thuy_tinh",
+      "tint": 0,
+      "width": 100,
+      "x": 0,
+      "y": 0
+    }
+  }
+}

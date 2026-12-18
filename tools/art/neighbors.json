@@ -1,0 +1,847 @@
+[
+  {
+    "id": "MLAS02",
+    "slug": "mla_s02_black_neighbor",
+    "name": "BLACK NEIGHBOR",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 2
+  },
+  {
+    "id": "MLAS03",
+    "slug": "mla_s03_white_suburban_dad",
+    "name": "WHITE SUBURBAN DAD",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_3",
+        "label": "Grill tongs",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 3
+  },
+  {
+    "id": "MLAS04",
+    "slug": "mla_s04_fat_old_man",
+    "name": "FAT OLD MAN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 4
+  },
+  {
+    "id": "MLAS05",
+    "slug": "mla_s05_skinny_old_lady",
+    "name": "SKINNY OLD LADY",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_5",
+        "label": "Walking cane",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 5
+  },
+  {
+    "id": "MLAS10",
+    "slug": "mla_s10_firefighter",
+    "name": "FIREFIGHTER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 10
+  },
+  {
+    "id": "MLAS12",
+    "slug": "mla_s12_grocery_cashier",
+    "name": "GROCERY CASHIER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_12",
+        "label": "Scanner",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 12
+  },
+  {
+    "id": "MLAS13",
+    "slug": "mla_s13_boba_barista",
+    "name": "BOBA BARISTA",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_13",
+        "label": "Bubble tea",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 13
+  },
+  {
+    "id": "MLAS14",
+    "slug": "mla_s14_dim_sum_auntie",
+    "name": "DIM SUM AUNTIE",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_14",
+        "label": "Bamboo steamer",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 14
+  },
+  {
+    "id": "MLAS15",
+    "slug": "mla_s15_delivery_driver",
+    "name": "DELIVERY DRIVER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_15",
+        "label": "Phone",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 15
+  },
+  {
+    "id": "MLAS18",
+    "slug": "mla_s18_librarian",
+    "name": "LIBRARIAN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_18",
+        "label": "Library books",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 18
+  },
+  {
+    "id": "MLAS20",
+    "slug": "mla_s20_irs_tax_auditor",
+    "name": "IRS TAX AUDITOR",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_20",
+        "label": "Audit stamp",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 20
+  },
+  {
+    "id": "MLAS22",
+    "slug": "mla_s22_gym_bro",
+    "name": "GYM BRO",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_22",
+        "label": "Protein shaker",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 22
+  },
+  {
+    "id": "MLAS23",
+    "slug": "mla_s23_rich_businessman",
+    "name": "RICH BUSINESSMAN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_23",
+        "label": "Briefcase",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 23
+  },
+  {
+    "id": "MLAS24",
+    "slug": "mla_s24_street_barber",
+    "name": "STREET BARBER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_24",
+        "label": "Barber comb",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 24
+  },
+  {
+    "id": "MLAS25",
+    "slug": "mla_s25_uber_driver",
+    "name": "UBER DRIVER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_25",
+        "label": "Navigation",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 25
+  },
+  {
+    "id": "MLAS26",
+    "slug": "mla_s26_karen_mom",
+    "name": "KAREN MOM",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_26",
+        "label": "Iced coffee",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 26
+  },
+  {
+    "id": "MLAS27",
+    "slug": "mla_s27_skater_teen",
+    "name": "SKATER TEEN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_27",
+        "label": "Skateboard",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 27
+  },
+  {
+    "id": "MLAS28",
+    "slug": "mla_s28_jogger",
+    "name": "JOGGER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 28
+  },
+  {
+    "id": "MLAS29",
+    "slug": "mla_s29_bus_driver",
+    "name": "BUS DRIVER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_29",
+        "label": "Travel mug",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 29
+  },
+  {
+    "id": "MLAS30",
+    "slug": "mla_s30_tourist",
+    "name": "TOURIST",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_30",
+        "label": "Street map",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 30
+  },
+  {
+    "id": "MLAS32",
+    "slug": "mla_s32_crazy_cat_lady",
+    "name": "CRAZY CAT LADY",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 32
+  },
+  {
+    "id": "MLAS33",
+    "slug": "mla_s33_street_preacher",
+    "name": "STREET PREACHER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_33",
+        "label": "Megaphone",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 33
+  },
+  {
+    "id": "MLAS35",
+    "slug": "mla_s35_drunk_karaoke_uncle",
+    "name": "DRUNK KARAOKE UNCLE",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_35",
+        "label": "Microphone",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 35
+  },
+  {
+    "id": "MLAS36",
+    "slug": "mla_s36_asian_ghost",
+    "name": "ASIAN GHOST",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 36
+  },
+  {
+    "id": "MLAS37",
+    "slug": "mla_s37_spooky_sheet_ghost",
+    "name": "SPOOKY SHEET GHOST",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 37
+  },
+  {
+    "id": "MLAS38",
+    "slug": "mla_s38_patrol_robot",
+    "name": "PATROL ROBOT",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 38
+  },
+  {
+    "id": "MLAS39",
+    "slug": "mla_s39_alien_tourist",
+    "name": "ALIEN TOURIST",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 39
+  },
+  {
+    "id": "MLAS40",
+    "slug": "mla_s40_fortune_teller",
+    "name": "FORTUNE TELLER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 40
+  },
+  {
+    "id": "MLAS41",
+    "slug": "mla_s41_nightclub_bouncer",
+    "name": "NIGHTCLUB BOUNCER",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 41
+  },
+  {
+    "id": "MLAS42",
+    "slug": "mla_s42_vegas_magician",
+    "name": "VEGAS MAGICIAN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_42",
+        "label": "White rabbit",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 42
+  },
+  {
+    "id": "MLAS43",
+    "slug": "mla_s43_underground_dj",
+    "name": "UNDERGROUND DJ",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_43",
+        "label": "Glow stick",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 43
+  },
+  {
+    "id": "MLAS44",
+    "slug": "mla_s44_pawn_shop_goblin",
+    "name": "PAWN SHOP GOBLIN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 44
+  },
+  {
+    "id": "MLAS45",
+    "slug": "mla_s45_infomercial_guy",
+    "name": "INFOMERCIAL GUY",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_45",
+        "label": "Blender",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 45
+  },
+  {
+    "id": "MLAS47",
+    "slug": "mla_s47_fake_crypto_guru",
+    "name": "FAKE CRYPTO GURU",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_47",
+        "label": "Ring light",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 47
+  },
+  {
+    "id": "MLAS48",
+    "slug": "mla_s48_conspiracy_bigfoot",
+    "name": "CONSPIRACY BIGFOOT",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "design": 48
+  },
+  {
+    "id": "MLAS49",
+    "slug": "mla_s49_angry_traffic_warden",
+    "name": "ANGRY TRAFFIC WARDEN",
+    "ip": "MyLittleAsians",
+    "subtitle": "Supporting cast",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_neighbors_49",
+        "label": "Ticket scanner",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "design": 49
+  }
+]

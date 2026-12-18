@@ -1,0 +1,4 @@
+Mama Wok | wave | 24 | wide | Where's my lunch?
+Phat Wang | hide | 32 | close
+Mama Wok | angry | 36 | shake | Phat!
+Phat Wang | run | 24 | follow

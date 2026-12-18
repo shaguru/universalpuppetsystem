@@ -1,0 +1,2271 @@
+{
+  "version": "1.0.0",
+  "characters": [
+    {
+      "id": "01",
+      "slug": "01_thuy_tinh",
+      "ip": "VanTich",
+      "name": "THUỶ TINH",
+      "subtitle": "Sea God · 'Ông Hoàng FA'",
+      "palette": [
+        "#88EDF0",
+        "#4C73FC",
+        "#F97B40",
+        "#3253BA",
+        "#F3EB2D"
+      ],
+      "head_to_body_ratio": 1.83,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "02_my_nuong",
+      "ip": "VanTich",
+      "name": "MỴ NƯƠNG",
+      "subtitle": "Royal Princess · 'Bánh Bèo Rich Kid'",
+      "palette": [
+        "#FBDCCA",
+        "#2E2A29",
+        "#F9DF1C",
+        "#FAEEF2",
+        "#F5588D",
+        "#CF1A3B"
+      ],
+      "head_to_body_ratio": 1.9,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "08_au_co",
+      "ip": "VanTich",
+      "name": "ÂU CƠ",
+      "subtitle": "Fairy Matriarch · 'Camera Chạy Bằng Cơm'",
+      "palette": [
+        "#FBDCCA",
+        "#292826",
+        "#E45FAE",
+        "#F3E932",
+        "#49D7A5",
+        "#F2EEC9"
+      ],
+      "head_to_body_ratio": 1.87,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "09_long_quan",
+      "ip": "VanTich",
+      "name": "LẠC LONG QUÂN",
+      "subtitle": "Sea Dragon Lord · 'Con Rồng Cháu Tiên'",
+      "palette": [
+        "#FBDBCA",
+        "#2E2A29",
+        "#2F9E2E",
+        "#EF3636",
+        "#F3EB2F"
+      ],
+      "head_to_body_ratio": 1.95,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "10_son_tinh",
+      "ip": "VanTich",
+      "name": "SƠN TINH",
+      "subtitle": "Mountain God · 'Tổng Tài Cringe Boy'",
+      "palette": [
+        "#FBDCCA",
+        "#2E2A29",
+        "#59BA47",
+        "#EF3536",
+        "#F3EB2E"
+      ],
+      "head_to_body_ratio": 1.82,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "16",
+      "slug": "16_giong",
+      "ip": "VanTich",
+      "name": "THÁNH GIÓNG",
+      "subtitle": "Mecha Bamboo Hero · 'Phù Đổng Thiên Vương'",
+      "palette": [
+        "#FBDCCA",
+        "#3A75DD",
+        "#8AEBF1",
+        "#F17A3E",
+        "#A6D435"
+      ],
+      "head_to_body_ratio": 1.88,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "04",
+      "ip": "VanTich",
+      "name": "VUA HÙNG",
+      "slug": "04_vua_hung",
+      "palette": [
+        "#FBDCCA",
+        "#FEDD1E",
+        "#F9F1E2",
+        "#203F7F",
+        "#5240AC"
+      ],
+      "subtitle": "The king",
+      "head_to_body_ratio": 1.91,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "07",
+      "ip": "VanTich",
+      "name": "CÁM",
+      "slug": "07_cam",
+      "palette": [
+        "#FBDCCA",
+        "#2E2A29",
+        "#DB3A3F",
+        "#EE2D25",
+        "#31D9DA",
+        "#905B24",
+        "#9CE2E9"
+      ],
+      "subtitle": "The stepsister",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "11",
+      "ip": "VanTich",
+      "name": "CHẰN TINH",
+      "slug": "11_chan_tinh",
+      "palette": [
+        "#A55594",
+        "#61D661",
+        "#B3BBD2",
+        "#F3EB2E"
+      ],
+      "subtitle": "The monster",
+      "head_to_body_ratio": 1.98,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "13",
+      "ip": "VanTich",
+      "name": "THẠCH SANH",
+      "slug": "13_thach_sanh",
+      "palette": [
+        "#FBDCCA",
+        "#422424",
+        "#36BD82",
+        "#CDAF60",
+        "#9E4139"
+      ],
+      "subtitle": "The woodcutter",
+      "head_to_body_ratio": 1.98,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "14",
+      "ip": "VanTich",
+      "name": "KHOAI",
+      "slug": "14_khoai",
+      "palette": [
+        "#FBDCCA",
+        "#2F5AA9",
+        "#462009",
+        "#5AB54E",
+        "#B88E30"
+      ],
+      "subtitle": "The farmhand",
+      "head_to_body_ratio": 1.94,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "15",
+      "ip": "VanTich",
+      "name": "AN TIÊM",
+      "slug": "15_an_tiem",
+      "palette": [
+        "#FBDCCA",
+        "#353535",
+        "#F53F3E",
+        "#6DE383",
+        "#B4EBBC"
+      ],
+      "subtitle": "The island farmer",
+      "head_to_body_ratio": 1.95,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "18",
+      "ip": "VanTich",
+      "name": "ÔNG BỤT",
+      "slug": "18_ong_but",
+      "palette": [
+        "#FBDCCA",
+        "#FFF8EE",
+        "#AB88A1",
+        "#FFCE35"
+      ],
+      "subtitle": "The immortal",
+      "head_to_body_ratio": 1.92,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "21",
+      "ip": "VanTich",
+      "name": "TRƯNG TRẮC",
+      "slug": "21_trung_trac",
+      "palette": [
+        "#FBDBCB",
+        "#2E2A29",
+        "#D7342D",
+        "#F8DF20",
+        "#F89B3E"
+      ],
+      "subtitle": "The queen",
+      "head_to_body_ratio": 1.88,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "23",
+      "ip": "VanTich",
+      "name": "CUỘI",
+      "slug": "23_cuoi",
+      "palette": [
+        "#FBDCCA",
+        "#7F5966",
+        "#FF972A",
+        "#5F2201",
+        "#731537",
+        "#EFF2A3"
+      ],
+      "subtitle": "The moon boy",
+      "head_to_body_ratio": 1.93,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "24",
+      "ip": "VanTich",
+      "name": "EM KHẾ",
+      "slug": "24_em_khe",
+      "palette": [
+        "#FBDCCA",
+        "#353535",
+        "#F69D15",
+        "#F54B3C",
+        "#02D4BB"
+      ],
+      "subtitle": "The younger brother",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA01",
+      "slug": "mla_01_phat_wang",
+      "ip": "MyLittleAsians",
+      "name": "PHAT WANG",
+      "subtitle": "Super Nerd Uncle · Beijing-Bikini Belly & Plaid Shorts",
+      "palette": [
+        "#F4C4A2",
+        "#F5EFE0",
+        "#6E9183",
+        "#355AA8",
+        "#E8A435"
+      ],
+      "head_to_body_ratio": 2.15,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA02",
+      "slug": "mla_02_don_tuan",
+      "ip": "MyLittleAsians",
+      "name": "DON TUAN",
+      "subtitle": "Bro Dating-Coach · Fedora, Dragon Silk Shirt & Jade Pendant",
+      "palette": [
+        "#E5AD84",
+        "#C92B2B",
+        "#E8B73B",
+        "#D2B48C",
+        "#2C8E5B"
+      ],
+      "head_to_body_ratio": 2.02,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA03",
+      "slug": "mla_03_yua_wong",
+      "ip": "MyLittleAsians",
+      "name": "YUA WONG",
+      "subtitle": "Conspiracy Skeptic · Tinfoil Hat & Striped Grandpa Pajamas",
+      "palette": [
+        "#F0BC96",
+        "#C8D0D8",
+        "#8AB2D6",
+        "#F4F6F8",
+        "#355AA8"
+      ],
+      "head_to_body_ratio": 1.88,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA04",
+      "slug": "mla_04_yu_dum",
+      "ip": "MyLittleAsians",
+      "name": "YU DUM",
+      "subtitle": "Mad Scientist Anarchist · Flaming Hair, Goggles & Scorched Lab Coat",
+      "palette": [
+        "#ECAE84",
+        "#F4F1EA",
+        "#F36B21",
+        "#9C8F68",
+        "#5AD44E"
+      ],
+      "head_to_body_ratio": 1.82,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA05",
+      "slug": "mla_05_shaguru_san",
+      "ip": "MyLittleAsians",
+      "name": "SHAGURU SAN",
+      "subtitle": "Shaolin × AI Tech Master · Man-Bun, Cyber-Tunic & Prayer Beads",
+      "palette": [
+        "#F0BC96",
+        "#7AA694",
+        "#55F0F5",
+        "#5C3D2E",
+        "#26282E"
+      ],
+      "head_to_body_ratio": 2.02,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA06",
+      "slug": "mla_06_renusha",
+      "ip": "MyLittleAsians",
+      "name": "RENUSHA",
+      "subtitle": "Enlightened Fitness Guru · Lotus Halo, Saffron Kurta & Crystal",
+      "palette": [
+        "#C68652",
+        "#F4A623",
+        "#FBF6E2",
+        "#3A3840",
+        "#E84855"
+      ],
+      "head_to_body_ratio": 1.99,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA07",
+      "slug": "mla_07_phuc_dat",
+      "ip": "MyLittleAsians",
+      "name": "PHUC DAT",
+      "subtitle": "Vulgar Truth-Teller · Tiger-Print Silk Shirt & Megaphone",
+      "palette": [
+        "#E8B088",
+        "#E6A52E",
+        "#262220",
+        "#3B393E",
+        "#D63A32"
+      ],
+      "head_to_body_ratio": 2.12,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA08",
+      "slug": "mla_08_hung_dong",
+      "ip": "MyLittleAsians",
+      "name": "HUNG DONG",
+      "subtitle": "Trend Hustler · Aviators, Monogram Tracksuit & Sling Bag",
+      "palette": [
+        "#ECBA94",
+        "#C9B08E",
+        "#6F5841",
+        "#2A2626",
+        "#58B368"
+      ],
+      "head_to_body_ratio": 2.12,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA09",
+      "slug": "mla_09_tu_hai",
+      "ip": "MyLittleAsians",
+      "name": "TU HAI",
+      "subtitle": "Chill Hip-Hop Uncle · Red Beret, 90s Tracksuit & Gold Chain",
+      "palette": [
+        "#DC9E74",
+        "#C4262E",
+        "#F0C436",
+        "#2B282A",
+        "#F6F4EE"
+      ],
+      "head_to_body_ratio": 2.08,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA10",
+      "slug": "mla_10_mama_wok",
+      "ip": "MyLittleAsians",
+      "name": "MAMA WOK",
+      "subtitle": "Kung Fu Landlady Matriarch",
+      "palette": [
+        "#ECAF88",
+        "#378B89",
+        "#E9778A",
+        "#F2DA70",
+        "#F3E8D8"
+      ],
+      "head_to_body_ratio": 2.52,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA11",
+      "slug": "mla_11_suk_ho",
+      "ip": "MyLittleAsians",
+      "name": "SUK HO",
+      "subtitle": "Savvy Gen-Z Cousin · Sleek Bob, Sage Cardigan & Denim Shorts",
+      "palette": [
+        "#F4C4A0",
+        "#A8CBB0",
+        "#587EA8",
+        "#262326",
+        "#F7F4EE"
+      ],
+      "head_to_body_ratio": 2.12,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA12",
+      "slug": "mla_12_bich_mai",
+      "ip": "MyLittleAsians",
+      "name": "BICH MAI",
+      "subtitle": "HOA President Villain",
+      "palette": [
+        "#EAB08A",
+        "#9D3B68",
+        "#3F4148",
+        "#D6D8DC",
+        "#B82B36"
+      ],
+      "head_to_body_ratio": 2.9,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA13",
+      "slug": "mla_13_auntie_giang_mai",
+      "ip": "MyLittleAsians",
+      "name": "AUNTIE GIANG MAI",
+      "subtitle": "Mahjong-Queen Rival",
+      "palette": [
+        "#F0BC96",
+        "#2BA19E",
+        "#E6C150",
+        "#FAF7F0",
+        "#38A068"
+      ],
+      "head_to_body_ratio": 2.9,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA14",
+      "ip": "MyLittleAsians",
+      "name": "MAI HO",
+      "slug": "mla_14_mai_ho",
+      "palette": [
+        "#FFCCAB",
+        "#B7A4EE",
+        "#423660",
+        "#282430",
+        "#FFE2A1"
+      ],
+      "subtitle": "Suk Ho’s sister · Round Glasses, High Ponytail & Lilac Knit",
+      "head_to_body_ratio": 2.3,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLA15",
+      "ip": "MyLittleAsians",
+      "name": "YU HO",
+      "slug": "mla_15_yu_ho",
+      "palette": [
+        "#FFCCAB",
+        "#F88254",
+        "#FFE9C5",
+        "#4C7198",
+        "#FFE260"
+      ],
+      "subtitle": "Suk Ho’s sister · Double Buns, Tangerine Hoodie & Daisy Clips",
+      "head_to_body_ratio": 2.12,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS01",
+      "ip": "MyLittleAsians",
+      "name": "OLD MAN ON THE STREET",
+      "slug": "mla_s01_old_man_on_the_street",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.25,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS06",
+      "ip": "MyLittleAsians",
+      "name": "ASIAN POLICEMAN",
+      "slug": "mla_s06_asian_policeman",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.25,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS07",
+      "ip": "MyLittleAsians",
+      "name": "BLIND DOCTOR",
+      "slug": "mla_s07_blind_doctor",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.29,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS08",
+      "ip": "MyLittleAsians",
+      "name": "PRIEST",
+      "slug": "mla_s08_priest",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.29,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS09",
+      "ip": "MyLittleAsians",
+      "name": "BUDDHIST MONK",
+      "slug": "mla_s09_buddhist_monk",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.46,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS11",
+      "ip": "MyLittleAsians",
+      "name": "BUTCHER",
+      "slug": "mla_s11_butcher",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.35,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS16",
+      "ip": "MyLittleAsians",
+      "name": "MAILMAN",
+      "slug": "mla_s16_mailman",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.32,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS17",
+      "ip": "MyLittleAsians",
+      "name": "SCHOOL PRINCIPAL",
+      "slug": "mla_s17_school_principal",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.46,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS19",
+      "ip": "MyLittleAsians",
+      "name": "JUDGE",
+      "slug": "mla_s19_judge",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.29,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS21",
+      "ip": "MyLittleAsians",
+      "name": "HOT CHICK",
+      "slug": "mla_s21_hot_chick",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.56,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS31",
+      "ip": "MyLittleAsians",
+      "name": "NEIGHBORHOOD PERV",
+      "slug": "mla_s31_neighborhood_perv",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.17,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS34",
+      "ip": "MyLittleAsians",
+      "name": "SHADY TRENCH COAT GUY",
+      "slug": "mla_s34_shady_trench_coat_guy",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.32,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS46",
+      "ip": "MyLittleAsians",
+      "name": "KUNG FU GRANDMASTER",
+      "slug": "mla_s46_kung_fu_grandmaster",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.33,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS50",
+      "ip": "MyLittleAsians",
+      "name": "TALKING LUCKY CAT",
+      "slug": "mla_s50_talking_lucky_cat",
+      "palette": [
+        "#ffccab",
+        "#382337",
+        "#ffce21"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 1.93,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "25",
+      "ip": "VanTich",
+      "name": "CÔNG CHÚA LIỄU HẠNH",
+      "slug": "25_cong_chua_lieu_hanh",
+      "palette": [
+        "#ffccab",
+        "#d92b36",
+        "#732138",
+        "#ffce21"
+      ],
+      "subtitle": "Folk belief",
+      "head_to_body_ratio": 2,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "26",
+      "ip": "VanTich",
+      "name": "THỔ CÔNG",
+      "slug": "26_tho_cong",
+      "palette": [
+        "#ffccab",
+        "#fa393e",
+        "#ffefd0",
+        "#ffce21"
+      ],
+      "subtitle": "Folk belief",
+      "head_to_body_ratio": 2.05,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "27",
+      "ip": "VanTich",
+      "name": "THỔ KỲ",
+      "slug": "27_tho_ky",
+      "palette": [
+        "#ffccab",
+        "#d92b36",
+        "#4ab53d",
+        "#ffce21"
+      ],
+      "subtitle": "Folk belief",
+      "head_to_body_ratio": 2.05,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "28",
+      "ip": "VanTich",
+      "name": "THỔ ĐỊA",
+      "slug": "28_tho_dia",
+      "palette": [
+        "#ffccab",
+        "#fa393e",
+        "#d6ae80",
+        "#ffce21"
+      ],
+      "subtitle": "Folk belief",
+      "head_to_body_ratio": 2.03,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "06",
+      "ip": "VanTich",
+      "name": "CHIM LẠ",
+      "slug": "06_chim_la",
+      "palette": [
+        "#fa393e",
+        "#fa393e",
+        "#ff8030",
+        "#ffce21"
+      ],
+      "subtitle": "Folktales",
+      "head_to_body_ratio": 1.84,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "03",
+      "ip": "VanTich",
+      "name": "TẤM",
+      "slug": "03_tam",
+      "palette": [
+        "#ffccab",
+        "#e63c87",
+        "#e63c87",
+        "#ffce21"
+      ],
+      "subtitle": "Folktales",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "05",
+      "ip": "VanTich",
+      "name": "ĐIỂU TINH",
+      "slug": "05_dieu_tinh",
+      "palette": [
+        "#c97a47",
+        "#c97a47",
+        "#ffac22",
+        "#d98b52"
+      ],
+      "subtitle": "Folktales",
+      "head_to_body_ratio": 1.88,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "32",
+      "ip": "VanTich",
+      "name": "BÀ TRIỆU · TRIỆU THỊ TRINH",
+      "slug": "32_ba_trieu",
+      "palette": [
+        "#ffccab",
+        "#66599e",
+        "#e63c87",
+        "#ffce21"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.9,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "33",
+      "ip": "VanTich",
+      "name": "BÙI THỊ XUÂN",
+      "slug": "33_bui_thi_xuan",
+      "palette": [
+        "#ffccab",
+        "#224f5e",
+        "#224f5e",
+        "#d92b36"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "34",
+      "ip": "VanTich",
+      "name": "HỒ XUÂN HƯƠNG",
+      "slug": "34_ho_xuan_huong",
+      "palette": [
+        "#ffccab",
+        "#fa393e",
+        "#d92b36",
+        "#ffce21"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.93,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "35",
+      "ip": "VanTich",
+      "name": "LÊ LỢI",
+      "slug": "35_le_loi",
+      "palette": [
+        "#ffccab",
+        "#ffcb54",
+        "#ffcb54",
+        "#fa393e"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "36",
+      "ip": "VanTich",
+      "name": "LÊ ĐẠI HÀNH",
+      "slug": "36_le_dai_hanh",
+      "palette": [
+        "#ffccab",
+        "#5e3196",
+        "#66599e",
+        "#ffce21"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.94,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "37",
+      "ip": "VanTich",
+      "name": "LÝ NAM ĐẾ",
+      "slug": "37_ly_nam_de",
+      "palette": [
+        "#ffccab",
+        "#d92b36",
+        "#fa393e",
+        "#ffce21"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.98,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "38",
+      "ip": "VanTich",
+      "name": "MAI HẮC ĐẾ",
+      "slug": "38_mai_hac_de",
+      "palette": [
+        "#ffccab",
+        "#603c32",
+        "#3159d7",
+        "#ffac22"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "39",
+      "ip": "VanTich",
+      "name": "NGUYỄN TRÃI",
+      "slug": "39_nguyen_trai",
+      "palette": [
+        "#ffccab",
+        "#182341",
+        "#182341",
+        "#ffefd0"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 2.05,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "40",
+      "ip": "VanTich",
+      "name": "NGÔ QUYỀN",
+      "slug": "40_ngo_quyen",
+      "palette": [
+        "#ffccab",
+        "#22b88b",
+        "#3159d7",
+        "#d92b36"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "41",
+      "ip": "VanTich",
+      "name": "PHẠM NGŨ LÃO",
+      "slug": "41_pham_ngu_lao",
+      "palette": [
+        "#ffccab",
+        "#603c32",
+        "#40271f",
+        "#fa393e"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.88,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "42",
+      "ip": "VanTich",
+      "name": "TRIỆU VIỆT VƯƠNG",
+      "slug": "42_trieu_viet_vuong",
+      "palette": [
+        "#ffccab",
+        "#4ab53d",
+        "#71c439",
+        "#3469ea"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.87,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "43",
+      "ip": "VanTich",
+      "name": "TRƯNG NHỊ",
+      "slug": "43_trung_nhi",
+      "palette": [
+        "#ffccab",
+        "#2a514d",
+        "#22b88b",
+        "#ffce21"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "44",
+      "ip": "VanTich",
+      "name": "TRẦN HƯNG ĐẠO",
+      "slug": "44_tran_hung_dao",
+      "palette": [
+        "#ffccab",
+        "#ffac22",
+        "#c97a47",
+        "#ffce21"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.92,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "45",
+      "ip": "VanTich",
+      "name": "ĐINH BỘ LĨNH",
+      "slug": "45_dinh_bo_linh",
+      "palette": [
+        "#ffccab",
+        "#ff8030",
+        "#ff8030",
+        "#ffcb54"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "20",
+      "ip": "VanTich",
+      "name": "MỴ CHÂU",
+      "slug": "20_my_chau",
+      "palette": [
+        "#ffccab",
+        "#3159d7",
+        "#3159d7",
+        "#ffe0e8"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.9,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "22",
+      "ip": "VanTich",
+      "name": "THẦN TRỤ TRỜI",
+      "slug": "22_than_tru_troi",
+      "palette": [
+        "#eea477",
+        "#eea477",
+        "#3159d7",
+        "#ffce21"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.92,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "48",
+      "ip": "VanTich",
+      "name": "TRỌNG THỦY",
+      "slug": "48_trong_thuy",
+      "palette": [
+        "#ffccab",
+        "#224f5e",
+        "#182341",
+        "#3159d7"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "49",
+      "ip": "VanTich",
+      "name": "ANH LÍNH",
+      "slug": "49_anh_linh",
+      "palette": [
+        "#ffccab",
+        "#fa393e",
+        "#d92b36",
+        "#ffce21"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 1.94,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "12",
+      "ip": "VanTich",
+      "name": "CỤ RÙA",
+      "slug": "12_cu_rua",
+      "palette": [
+        "#ffcb54",
+        "#ffce21",
+        "#ffcb54",
+        "#ffebbe"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.83,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "51",
+      "ip": "VanTich",
+      "name": "GÀ CÁO",
+      "slug": "51_ga_cao",
+      "palette": [
+        "#ffebbe",
+        "#ffefd0",
+        "#ffcb54",
+        "#ff8030"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 1.78,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "52",
+      "ip": "VanTich",
+      "name": "KÊ TINH",
+      "slug": "52_ke_tinh",
+      "palette": [
+        "#ffccab",
+        "#ffcb54",
+        "#ffefd0",
+        "#ff5284"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 2.03,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "19A",
+      "ip": "VanTich",
+      "name": "TEAM BỈM · ĐỎ",
+      "slug": "19_team_bim_red",
+      "palette": [
+        "#ffccab",
+        "#fa393e",
+        "#fa393e",
+        "#ffebbe"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 1.67,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "19B",
+      "ip": "VanTich",
+      "name": "TEAM BỈM · VÀNG",
+      "slug": "19_team_bim_gold",
+      "palette": [
+        "#ffccab",
+        "#ffcb54",
+        "#ffcb54",
+        "#ffebbe"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 1.68,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "19C",
+      "ip": "VanTich",
+      "name": "TEAM BỈM · XANH",
+      "slug": "19_team_bim_blue",
+      "palette": [
+        "#ffccab",
+        "#3159d7",
+        "#3159d7",
+        "#ffebbe"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 1.78,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "17",
+      "ip": "VanTich",
+      "name": "TIÊN HỒ",
+      "slug": "17_tien_ho",
+      "palette": [
+        "#ffccab",
+        "#86b3dd",
+        "#a7cdae",
+        "#3159d7"
+      ],
+      "subtitle": "Studio ensemble",
+      "head_to_body_ratio": 1.97,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "55",
+      "ip": "VanTich",
+      "name": "NGỰA SẮT THÁNH GIÓNG",
+      "slug": "55_ngua_sat_giong",
+      "palette": [
+        "#3159d7",
+        "#ff8030",
+        "#182341"
+      ],
+      "subtitle": "Companion",
+      "head_to_body_ratio": 1.89,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "56",
+      "ip": "VanTich",
+      "name": "VOI HAI BÀ TRƯNG",
+      "slug": "56_voi_hai_ba_trung",
+      "palette": [
+        "#8b7973",
+        "#fa393e",
+        "#ffefd0"
+      ],
+      "subtitle": "Companion",
+      "head_to_body_ratio": 2.02,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "57",
+      "ip": "VanTich",
+      "name": "VOI CHÍN NGÀ",
+      "slug": "57_voi_chin_nga",
+      "palette": [
+        "#d6d4d4",
+        "#4ab53d",
+        "#ffefd0"
+      ],
+      "subtitle": "Companion",
+      "head_to_body_ratio": 2.02,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "58",
+      "ip": "VanTich",
+      "name": "NGỰA CHÍN HỒNG MAO",
+      "slug": "58_ngua_chin_hong_mao",
+      "palette": [
+        "#ffebbe",
+        "#fa393e",
+        "#875035"
+      ],
+      "subtitle": "Companion",
+      "head_to_body_ratio": 1.89,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "59",
+      "ip": "VanTich",
+      "name": "GÀ CHÍN CỰA",
+      "slug": "59_ga_chin_cua",
+      "palette": [
+        "#ffce21",
+        "#ffefd0",
+        "#ff8030",
+        "#22b88b"
+      ],
+      "subtitle": "Companion",
+      "head_to_body_ratio": 1.88,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "60",
+      "ip": "VanTich",
+      "name": "QUANG TRUNG · NGUYỄN HUỆ",
+      "slug": "60_quang_trung",
+      "palette": [
+        "#ffccab",
+        "#ffcb54",
+        "#ffac22",
+        "#fa393e"
+      ],
+      "subtitle": "History",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "61",
+      "ip": "VanTich",
+      "name": "AN DƯƠNG VƯƠNG",
+      "slug": "61_an_duong_vuong",
+      "palette": [
+        "#ffccab",
+        "#4ab53d",
+        "#2a514d",
+        "#ffce21"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "62",
+      "ip": "VanTich",
+      "name": "LÝ THÔNG",
+      "slug": "62_ly_thong",
+      "palette": [
+        "#ffccab",
+        "#d92b36",
+        "#875035",
+        "#ffac22"
+      ],
+      "subtitle": "Folktales",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "63",
+      "ip": "VanTich",
+      "name": "LANG LIÊU",
+      "slug": "63_lang_lieu",
+      "palette": [
+        "#ffccab",
+        "#71c439",
+        "#ffebbe",
+        "#ffefd0"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "64",
+      "ip": "VanTich",
+      "name": "CHỬ ĐỒNG TỬ",
+      "slug": "64_chu_dong_tu",
+      "palette": [
+        "#ffccab",
+        "#238d8e",
+        "#22b88b",
+        "#a7cdae"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "65",
+      "ip": "VanTich",
+      "name": "TIÊN DUNG",
+      "slug": "65_tien_dung",
+      "palette": [
+        "#ffccab",
+        "#d92b36",
+        "#ff895a",
+        "#ffce21"
+      ],
+      "subtitle": "Myths & legends",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "66",
+      "ip": "VanTich",
+      "name": "CHỊ HẰNG",
+      "slug": "66_chi_hang",
+      "palette": [
+        "#ffccab",
+        "#ffefd0",
+        "#ffebbe",
+        "#22b88b"
+      ],
+      "subtitle": "Companion",
+      "head_to_body_ratio": 1.96,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS02",
+      "ip": "MyLittleAsians",
+      "name": "BLACK NEIGHBOR",
+      "slug": "mla_s02_black_neighbor",
+      "palette": [
+        "#ae6442",
+        "#29232c",
+        "#224f5e",
+        "#b8935a"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.33,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS03",
+      "ip": "MyLittleAsians",
+      "name": "WHITE SUBURBAN DAD",
+      "slug": "mla_s03_white_suburban_dad",
+      "palette": [
+        "#ffccab",
+        "#603c32",
+        "#86b3dd",
+        "#d6ae80"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.32,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS04",
+      "ip": "MyLittleAsians",
+      "name": "FAT OLD MAN",
+      "slug": "mla_s04_fat_old_man",
+      "palette": [
+        "#f6be9d",
+        "#8b7973",
+        "#732138",
+        "#b8935a"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.4,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS05",
+      "ip": "MyLittleAsians",
+      "name": "SKINNY OLD LADY",
+      "slug": "mla_s05_skinny_old_lady",
+      "palette": [
+        "#ffccab",
+        "#d6d4d4",
+        "#b58da9",
+        "#683296"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.37,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS10",
+      "ip": "MyLittleAsians",
+      "name": "FIREFIGHTER",
+      "slug": "mla_s10_firefighter",
+      "palette": [
+        "#eea477",
+        "#29232c",
+        "#42434e",
+        "#42434e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.24,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS12",
+      "ip": "MyLittleAsians",
+      "name": "GROCERY CASHIER",
+      "slug": "mla_s12_grocery_cashier",
+      "palette": [
+        "#ffccab",
+        "#422633",
+        "#467769",
+        "#537baa"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.39,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS13",
+      "ip": "MyLittleAsians",
+      "name": "BOBA BARISTA",
+      "slug": "mla_s13_boba_barista",
+      "palette": [
+        "#ffccab",
+        "#29232c",
+        "#ffefd0",
+        "#293753"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.27,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS14",
+      "ip": "MyLittleAsians",
+      "name": "DIM SUM AUNTIE",
+      "slug": "mla_s14_dim_sum_auntie",
+      "palette": [
+        "#f6be9d",
+        "#21222c",
+        "#d92b36",
+        "#40271f"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.32,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS15",
+      "ip": "MyLittleAsians",
+      "name": "DELIVERY DRIVER",
+      "slug": "mla_s15_delivery_driver",
+      "palette": [
+        "#eea477",
+        "#422633",
+        "#71c439",
+        "#42434e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.27,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS18",
+      "ip": "MyLittleAsians",
+      "name": "LIBRARIAN",
+      "slug": "mla_s18_librarian",
+      "palette": [
+        "#ffccab",
+        "#8b7973",
+        "#224f5e",
+        "#b8935a"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.15,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS20",
+      "ip": "MyLittleAsians",
+      "name": "IRS TAX AUDITOR",
+      "slug": "mla_s20_irs_tax_auditor",
+      "palette": [
+        "#ffefd0",
+        "#363342",
+        "#7c7d89",
+        "#42434e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.51,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS22",
+      "ip": "MyLittleAsians",
+      "name": "GYM BRO",
+      "slug": "mla_s22_gym_bro",
+      "palette": [
+        "#eea477",
+        "#29232c",
+        "#71c439",
+        "#29232c"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.24,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS23",
+      "ip": "MyLittleAsians",
+      "name": "RICH BUSINESSMAN",
+      "slug": "mla_s23_rich_businessman",
+      "palette": [
+        "#ffccab",
+        "#29232c",
+        "#182341",
+        "#182341"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.35,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS24",
+      "ip": "MyLittleAsians",
+      "name": "STREET BARBER",
+      "slug": "mla_s24_street_barber",
+      "palette": [
+        "#c97a47",
+        "#29232c",
+        "#f4f0e9",
+        "#21222c"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.21,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS25",
+      "ip": "MyLittleAsians",
+      "name": "UBER DRIVER",
+      "slug": "mla_s25_uber_driver",
+      "palette": [
+        "#eea477",
+        "#875035",
+        "#7c7d89",
+        "#537baa"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.35,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS26",
+      "ip": "MyLittleAsians",
+      "name": "KAREN MOM",
+      "slug": "mla_s26_karen_mom",
+      "palette": [
+        "#f6be9d",
+        "#d6ae80",
+        "#ff895a",
+        "#a7cdae"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.32,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS27",
+      "ip": "MyLittleAsians",
+      "name": "SKATER TEEN",
+      "slug": "mla_s27_skater_teen",
+      "palette": [
+        "#ffccab",
+        "#422633",
+        "#224f5e",
+        "#537baa"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.26,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS28",
+      "ip": "MyLittleAsians",
+      "name": "JOGGER",
+      "slug": "mla_s28_jogger",
+      "palette": [
+        "#eea477",
+        "#875035",
+        "#ffcb54",
+        "#238d8e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.35,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS29",
+      "ip": "MyLittleAsians",
+      "name": "BUS DRIVER",
+      "slug": "mla_s29_bus_driver",
+      "palette": [
+        "#d98b52",
+        "#363342",
+        "#86b3dd",
+        "#293753"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.39,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS30",
+      "ip": "MyLittleAsians",
+      "name": "TOURIST",
+      "slug": "mla_s30_tourist",
+      "palette": [
+        "#ffccab",
+        "#40271f",
+        "#ff8030",
+        "#d6ae80"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.24,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS32",
+      "ip": "MyLittleAsians",
+      "name": "CRAZY CAT LADY",
+      "slug": "mla_s32_crazy_cat_lady",
+      "palette": [
+        "#ffccab",
+        "#d6d4d4",
+        "#ffe0e8",
+        "#a7cdae"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.13,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS33",
+      "ip": "MyLittleAsians",
+      "name": "STREET PREACHER",
+      "slug": "mla_s33_street_preacher",
+      "palette": [
+        "#eea477",
+        "#40271f",
+        "#875035",
+        "#eea477"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.29,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS35",
+      "ip": "MyLittleAsians",
+      "name": "DRUNK KARAOKE UNCLE",
+      "slug": "mla_s35_drunk_karaoke_uncle",
+      "palette": [
+        "#eea477",
+        "#29232c",
+        "#ffefd0",
+        "#42434e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.39,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS36",
+      "ip": "MyLittleAsians",
+      "name": "ASIAN GHOST",
+      "slug": "mla_s36_asian_ghost",
+      "palette": [
+        "#a7cdae",
+        "#21222c",
+        "#182341",
+        "#182341"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.29,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS37",
+      "ip": "MyLittleAsians",
+      "name": "SPOOKY SHEET GHOST",
+      "slug": "mla_s37_spooky_sheet_ghost",
+      "palette": [
+        "#aacdf7",
+        "#aacdf7",
+        "#dbe6ee",
+        "#dbe6ee"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.35,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS38",
+      "ip": "MyLittleAsians",
+      "name": "PATROL ROBOT",
+      "slug": "mla_s38_patrol_robot",
+      "palette": [
+        "#a7b3bc",
+        "#a7b3bc",
+        "#a7b3bc",
+        "#465564"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.13,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS39",
+      "ip": "MyLittleAsians",
+      "name": "ALIEN TOURIST",
+      "slug": "mla_s39_alien_tourist",
+      "palette": [
+        "#4ab53d",
+        "#4ab53d",
+        "#f4f0e9",
+        "#b8935a"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.16,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS40",
+      "ip": "MyLittleAsians",
+      "name": "FORTUNE TELLER",
+      "slug": "mla_s40_fortune_teller",
+      "palette": [
+        "#eea477",
+        "#21222c",
+        "#683296",
+        "#66599e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.14,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS41",
+      "ip": "MyLittleAsians",
+      "name": "NIGHTCLUB BOUNCER",
+      "slug": "mla_s41_nightclub_bouncer",
+      "palette": [
+        "#ae6442",
+        "#21222c",
+        "#21222c",
+        "#21222c"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.4,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS42",
+      "ip": "MyLittleAsians",
+      "name": "VEGAS MAGICIAN",
+      "slug": "mla_s42_vegas_magician",
+      "palette": [
+        "#ffccab",
+        "#21222c",
+        "#29232c",
+        "#29232c"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 1.98,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS43",
+      "ip": "MyLittleAsians",
+      "name": "UNDERGROUND DJ",
+      "slug": "mla_s43_underground_dj",
+      "palette": [
+        "#ae6442",
+        "#29232c",
+        "#d6d4d4",
+        "#42434e"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.08,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS44",
+      "ip": "MyLittleAsians",
+      "name": "PAWN SHOP GOBLIN",
+      "slug": "mla_s44_pawn_shop_goblin",
+      "palette": [
+        "#eea477",
+        "#8b7973",
+        "#603c32",
+        "#616548"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.44,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS45",
+      "ip": "MyLittleAsians",
+      "name": "INFOMERCIAL GUY",
+      "slug": "mla_s45_infomercial_guy",
+      "palette": [
+        "#f6be9d",
+        "#40271f",
+        "#3469ea",
+        "#3159d7"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.25,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS47",
+      "ip": "MyLittleAsians",
+      "name": "FAKE CRYPTO GURU",
+      "slug": "mla_s47_fake_crypto_guru",
+      "palette": [
+        "#eea477",
+        "#422633",
+        "#e63c87",
+        "#21222c"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.21,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS48",
+      "ip": "MyLittleAsians",
+      "name": "CONSPIRACY BIGFOOT",
+      "slug": "mla_s48_conspiracy_bigfoot",
+      "palette": [
+        "#603c32",
+        "#875035",
+        "#732138",
+        "#603c32"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.26,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    },
+    {
+      "id": "MLAS49",
+      "ip": "MyLittleAsians",
+      "name": "ANGRY TRAFFIC WARDEN",
+      "slug": "mla_s49_angry_traffic_warden",
+      "palette": [
+        "#ff895a",
+        "#40271f",
+        "#293753",
+        "#293753"
+      ],
+      "subtitle": "Supporting cast",
+      "head_to_body_ratio": 2.24,
+      "views": [
+        "front",
+        "three_quarter"
+      ]
+    }
+  ]
+}

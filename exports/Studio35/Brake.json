@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "fps": 24,
+  "frames": 58,
+  "backdrop": "/backdrops/MyLittleAsians/06_Fitness_Sports/56_Basketball_Street_Court.jpg",
+  "fx": {
+    "spring": true,
+    "squash": 95,
+    "sway": 85,
+    "settle": 20,
+    "blur": true,
+    "shutter": 150
+  },
+  "actors": [
+    {
+      "base": {
+        "character": "mla_10_mama_wok",
+        "view": "three_quarter",
+        "flip": true,
+        "enable": [],
+        "cycle": "walk_happy",
+        "speed": 1
+      },
+      "actions": [
+        {
+          "at": 28,
+          "pose": "idle_neutral"
+        }
+      ],
+      "root": {
+        "x": {
+          "0": 1150,
+          "24": 899.9,
+          "28": 845
+        },
+        "y": {
+          "0": 640
+        },
+        "scale": {
+          "0": 0.51
+        }
+      }
+    },
+    {
+      "base": {
+        "character": "mla_01_phat_wang",
+        "view": "three_quarter",
+        "flip": false,
+        "enable": [],
+        "cycle": "run_hero",
+        "speed": 1
+      },
+      "actions": [
+        {
+          "at": 34,
+          "pose": "idle_neutral"
+        }
+      ],
+      "root": {
+        "x": {
+          "0": 110,
+          "30": 439.64,
+          "34": 512
+        },
+        "y": {
+          "0": 640
+        },
+        "scale": {
+          "0": 0.32
+        }
+      }
+    }
+  ]
+}

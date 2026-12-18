@@ -1,0 +1,63 @@
+#openArt,#modeDirect{color:var(--accent)}
+.topbar .modeBar button{padding:6px 8px}
+@media(max-width:1320px){.topbar .brand-title,.topbar .brand-sub{display:none}.topbar .modeBar button,.topbar .quickAudio button,.topbar .projectTools :is(button,select){font-size:11px;padding:5px 6px}.topbar .projectTools select{max-width:108px}}
+@media(max-width:1080px){.topbar .quickAudio{display:none}.topbar .modeBar button{padding:5px}.topbar .modeBar{gap:0}}
+#directPane{padding:0 13px 28px;position:relative;line-height:1.42}
+#directPane header,#artBoard header,#artBoard nav,#artBoard footer,.drRow{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#directPane header{padding:11px 0 6px;font-size:16px}
+#drCounter{font-variant-numeric:tabular-nums;background:var(--panel-elev);font-size:12px;border-radius:5px;padding:3px 8px;color:var(--accent);margin-right:auto}
+#directPane nav{display:flex;flex-wrap:wrap;position:sticky;top:0;background:var(--panel);gap:4px;z-index:2;padding:6px 0 9px;border-bottom:1px solid var(--border)}
+#directPane nav button{flex:auto;padding:6px;font-size:11px}
+#directPane h3{font-size:13px;margin:17px 0 8px;border-top:1px solid var(--border);padding-top:12px}
+#directPane article h3:first-child{border:0;padding-top:0;margin-top:10px}
+.drRow{margin-block:8px;align-items:end}
+.drRow label{flex:1 1 62px;min-width:0}
+#directPane .drRow button{flex:1 1 auto;min-height:31px}
+#directPane label,#artBoard label{font-size:11px;color:var(--muted);font-weight:600}
+#directPane :is(select,input:not([type=checkbox],[type=range]),textarea){border:1px solid var(--border);border-radius:6px;color:var(--ink);background:var(--panel-elev);padding:6px;min-height:30px;width:100%;font-size:12px;min-width:0}
+#directPane textarea{resize:vertical;line-height:1.5;font-family:inherit}
+#directPane button,#artBoard button{cursor:pointer}
+#directPane button:hover,#artBoard button:hover{color:var(--accent);border-color:var(--accent)}
+#directPane button:is(.prime,.chosen),#artBoard button:is(.prime,.chosen){color:white;background:#255dcc;border-color:#255dcc}
+#directPane button.armed{background:#bb3055;color:#fff;border-color:#bb3055}
+#directPane p,#artHint{font-size:12px;color:var(--muted);line-height:1.55;margin:8px 0}
+#directPane #drStatus,#drDraftInfo{font-size:12px;padding:8px 10px;background:var(--panel-elev);border-radius:7px;color:var(--muted);overflow-wrap:anywhere;white-space:pre-line}
+#drTarget label:first-child,.drRow label:has(#drMotion){flex:2.2}
+#drTarget label:nth-child(2){max-width:105px}
+.drPads{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:12px;text-align:center}
+.drPad{position:relative;cursor:crosshair;touch-action:none;background:linear-gradient(transparent 49%,#879bc151 49% 51%,transparent 51%),linear-gradient(90deg,transparent 49%,#879bc151 49% 51%,transparent 51%),radial-gradient(#7e9fee3a,transparent),var(--panel-elev);border:1px solid var(--border);height:92px;margin:6px;border-radius:10px}
+.drPad i{display:block;position:absolute;width:14px;height:14px;border-radius:50%;background:#366bea;border:2px solid white;box-shadow:0 1px 6px #142b5d5f;transform:translate(-50%,-50%);pointer-events:none}
+.drTiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:5px;margin:10px 0}
+#directPane .drTiles button,#directPane .drEvent button{font-size:11px;padding:7px 5px;overflow-wrap:anywhere}
+#directPane .drEvent{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px 0;border-bottom:1px solid var(--border)}
+#directPane .drEvent button:first-child{text-align:left;flex:1 1 118px;color:var(--accent)}
+#directPane .drEvent :is(input,select){width:60px;margin:0;padding:4px}
+#drSwatches img{display:block;width:100%;height:44px;object-fit:contain;margin-bottom:5px}
+#drSliders label{display:grid;grid-template-columns:90px 1fr 32px;align-items:center;margin:8px 0;text-transform:capitalize}
+#drSliders output{text-align:right}
+#drGraph{width:100%;touch-action:none;cursor:crosshair;background:var(--panel-elev);border-radius:9px;margin:6px 0}
+#drSheet{display:grid;grid-template-columns:40px 1.1fr .75fr .8fr 1.4fr;gap:3px;align-items:center;font-size:10px}
+#drSheet span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#directPane #drSheet :is(select,input){padding:2px;margin:0;font-size:10px}
+#drSheet b{overflow:hidden}
+#artBoard{width:min(1200px,96vw);height:min(830px,94vh);max-height:96vh;max-width:98vw;padding:0;overflow:hidden;border-radius:17px;border:1px solid var(--border);background:var(--panel);color:var(--ink);box-shadow:0 25px 96px #09183755;margin:auto}
+#artBoard[open]{display:flex;flex-direction:column}
+#artBoard::backdrop{background:#14203f77}
+#artBoard header{padding:14px;border-bottom:1px solid var(--border)}
+#artBoard header strong{font-size:17px;margin-right:auto}
+#artBoard :is(input,button,select){font:inherit;font-size:12px;padding:7px 8px;background:var(--panel);border-radius:6px;border:1px solid var(--border);color:var(--ink);min-width:0}
+#artBoard main{display:grid;grid-template-columns:20% minmax(260px,1fr) 22%;flex:1;min-height:0}
+#artBoard section,#artBoard aside{display:flex;flex-direction:column;min-height:0;gap:10px;padding:13px;overflow:auto;font-size:13px}
+#artBoard section{background:var(--panel-elev)}
+#artPad{flex:1;overflow:hidden;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);border-radius:12px;background:#263149;min-height:230px}
+#artPad canvas{background:repeating-conic-gradient(#e6e9f2 0 25%,#fff 0 50%) 0/20px 20px;cursor:crosshair;touch-action:none;box-shadow:0 6px 22px #17274255}
+#artBoard label{display:flex;align-items:center;gap:6px;justify-content:space-between;margin:6px 0}
+#artBoard label :is(input,select){width:57%;height:30px;padding:4px}
+#artLayers,#artAssets{display:flex;flex-direction:column;gap:5px;overflow:auto;min-height:94px;flex:1}
+#artLayers{flex-direction:column-reverse;justify-content:flex-start}
+#artLayers button,#artAssets button{flex-shrink:0}
+#artAssets img{display:block;max-height:74px;width:100%;object-fit:contain;margin-bottom:4px}
+#artBoard :disabled{opacity:.5}
+#artBoard #artFind{width:100%}
+#ccDraw{color:var(--accent)}
+@media(max-height:720px){#artBoard label{margin:1px 0}#artBoard label :is(input,select){height:24px}}

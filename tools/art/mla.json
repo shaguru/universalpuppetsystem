@@ -1,0 +1,458 @@
+[
+  {
+    "id": "MLA01",
+    "slug": "mla_01_phat_wang",
+    "ip": "MyLittleAsians",
+    "name": "PHAT WANG",
+    "subtitle": "Super Nerd Uncle · Beijing-Bikini Belly & Plaid Shorts",
+    "palette": [
+      "#F4C4A2",
+      "#F5EFE0",
+      "#6E9183",
+      "#355AA8",
+      "#E8A435"
+    ],
+    "head_to_body_ratio": 2.231,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_burger",
+        "label": "Double Cheeseburger",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      64.22,
+      62.73
+    ]
+  },
+  {
+    "id": "MLA02",
+    "slug": "mla_02_don_tuan",
+    "ip": "MyLittleAsians",
+    "name": "DON TUAN",
+    "subtitle": "Bro Dating-Coach · Fedora, Dragon Silk Shirt & Jade Pendant",
+    "palette": [
+      "#E5AD84",
+      "#C92B2B",
+      "#E8B73B",
+      "#D2B48C",
+      "#2C8E5B"
+    ],
+    "head_to_body_ratio": 2.231,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_mic",
+        "label": "Dating-Coach Mic",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      74.22,
+      124.73
+    ]
+  },
+  {
+    "id": "MLA03",
+    "slug": "mla_03_yua_wong",
+    "ip": "MyLittleAsians",
+    "name": "YUA WONG",
+    "subtitle": "Conspiracy Skeptic · Tinfoil Hat & Striped Grandpa Pajamas",
+    "palette": [
+      "#F0BC96",
+      "#C8D0D8",
+      "#8AB2D6",
+      "#F4F6F8",
+      "#355AA8"
+    ],
+    "head_to_body_ratio": 2.259,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_wakeup_sign",
+        "label": "WAKE UP! Sign",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      102.22,
+      210.13
+    ]
+  },
+  {
+    "id": "MLA04",
+    "slug": "mla_04_yu_dum",
+    "ip": "MyLittleAsians",
+    "name": "YU DUM",
+    "subtitle": "Mad Scientist Anarchist · Flaming Hair, Goggles & Scorched Lab Coat",
+    "palette": [
+      "#ECAE84",
+      "#F4F1EA",
+      "#F36B21",
+      "#9C8F68",
+      "#5AD44E"
+    ],
+    "head_to_body_ratio": 2.263,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_beaker",
+        "label": "Bubbling Flask",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      60.22,
+      100.13
+    ]
+  },
+  {
+    "id": "MLA05",
+    "slug": "mla_05_shaguru_san",
+    "ip": "MyLittleAsians",
+    "name": "SHAGURU SAN",
+    "subtitle": "Shaolin × AI Tech Master · Man-Bun, Cyber-Tunic & Prayer Beads",
+    "palette": [
+      "#F0BC96",
+      "#7AA694",
+      "#55F0F5",
+      "#5C3D2E",
+      "#26282E"
+    ],
+    "head_to_body_ratio": 2.253,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_cyber_katana",
+        "label": "Cyber-Katana",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      36.22,
+      312.65
+    ]
+  },
+  {
+    "id": "MLA06",
+    "slug": "mla_06_renusha",
+    "ip": "MyLittleAsians",
+    "name": "RENUSHA",
+    "subtitle": "Enlightened Fitness Guru · Lotus Halo, Saffron Kurta & Crystal",
+    "palette": [
+      "#C68652",
+      "#F4A623",
+      "#FBF6E2",
+      "#3A3840",
+      "#E84855"
+    ],
+    "head_to_body_ratio": 2.263,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_crystal",
+        "label": "Zen Quartz Crystal",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      46.22,
+      124.13
+    ]
+  },
+  {
+    "id": "MLA07",
+    "slug": "mla_07_phuc_dat",
+    "ip": "MyLittleAsians",
+    "name": "PHUC DAT",
+    "subtitle": "Vulgar Truth-Teller · Tiger-Print Silk Shirt & Megaphone",
+    "palette": [
+      "#E8B088",
+      "#E6A52E",
+      "#262220",
+      "#3B393E",
+      "#D63A32"
+    ],
+    "head_to_body_ratio": 2.231,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_megaphone",
+        "label": "Truth-Bomb Megaphone",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      136.22,
+      108.73
+    ]
+  },
+  {
+    "id": "MLA08",
+    "slug": "mla_08_hung_dong",
+    "ip": "MyLittleAsians",
+    "name": "HUNG DONG",
+    "subtitle": "Trend Hustler · Aviators, Monogram Tracksuit & Sling Bag",
+    "palette": [
+      "#ECBA94",
+      "#C9B08E",
+      "#6F5841",
+      "#2A2626",
+      "#58B368"
+    ],
+    "head_to_body_ratio": 2.253,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_cash_fan",
+        "label": "Hustler Cash Fan",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      72.22,
+      106.65
+    ]
+  },
+  {
+    "id": "MLA09",
+    "slug": "mla_09_tu_hai",
+    "ip": "MyLittleAsians",
+    "name": "TU HAI",
+    "subtitle": "Chill Hip-Hop Uncle · Red Beret, 90s Tracksuit & Gold Chain",
+    "palette": [
+      "#DC9E74",
+      "#C4262E",
+      "#F0C436",
+      "#2B282A",
+      "#F6F4EE"
+    ],
+    "head_to_body_ratio": 2.262,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_boombox",
+        "label": "90s Retro Boombox",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      88.22,
+      72.45
+    ]
+  },
+  {
+    "id": "MLA10",
+    "slug": "mla_10_mama_wok",
+    "ip": "MyLittleAsians",
+    "name": "MAMA WOK",
+    "subtitle": "Kung Fu Landlady Matriarch (2× Scale) · Rollers, Floral Robe & Wok-Ladle",
+    "palette": [
+      "#ECAF88",
+      "#378B89",
+      "#E9778A",
+      "#F2DA70",
+      "#F3E8D8"
+    ],
+    "head_to_body_ratio": 3.271,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_wok_ladle",
+        "label": "Brass Wok-Ladle Staff",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      70.24,
+      363.84
+    ]
+  },
+  {
+    "id": "MLA11",
+    "slug": "mla_11_suk_ho",
+    "ip": "MyLittleAsians",
+    "name": "SUK HO",
+    "subtitle": "Savvy Gen-Z Cousin · Sleek Bob, Sage Cardigan & Denim Shorts",
+    "palette": [
+      "#F4C4A0",
+      "#A8CBB0",
+      "#587EA8",
+      "#262326",
+      "#F7F4EE"
+    ],
+    "head_to_body_ratio": 2.185,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_boba",
+        "label": "Iced Boba Tea",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      46.34,
+      128.9
+    ]
+  },
+  {
+    "id": "MLA12",
+    "slug": "mla_12_bich_mai",
+    "ip": "MyLittleAsians",
+    "name": "BICH MAI",
+    "subtitle": "HOA President Villain (2× Scale) · Silver-Streak Bob & Power Blazer",
+    "palette": [
+      "#EAB08A",
+      "#9D3B68",
+      "#3F4148",
+      "#D6D8DC",
+      "#B82B36"
+    ],
+    "head_to_body_ratio": 3.206,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_hoa_clipboard",
+        "label": "HOA Violation Clipboard",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      68.2,
+      124.4
+    ]
+  },
+  {
+    "id": "MLA13",
+    "slug": "mla_13_auntie_giang_mai",
+    "ip": "MyLittleAsians",
+    "name": "AUNTIE GIANG MAI",
+    "subtitle": "Mahjong-Queen Rival (2× Scale) · Bouffant, Pearls & Turquoise Cheongsam",
+    "palette": [
+      "#F0BC96",
+      "#2BA19E",
+      "#E6C150",
+      "#FAF7F0",
+      "#38A068"
+    ],
+    "head_to_body_ratio": 3.285,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_folding_fan",
+        "label": "Red-Gold Folding Fan",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [],
+    "propPivot": [
+      121.36,
+      132.12
+    ]
+  },
+  {
+    "id": "MLA14",
+    "slug": "mla_14_mai_ho",
+    "ip": "MyLittleAsians",
+    "name": "MAI HO",
+    "subtitle": "Suk Ho’s sister · Round Glasses, High Ponytail & Lilac Knit",
+    "palette": [
+      "#FFCCAB",
+      "#B7A4EE",
+      "#423660",
+      "#282430",
+      "#FFE2A1"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [],
+    "gags_catalog": []
+  },
+  {
+    "id": "MLA15",
+    "slug": "mla_15_yu_ho",
+    "ip": "MyLittleAsians",
+    "name": "YU HO",
+    "subtitle": "Suk Ho’s sister · Double Buns, Tangerine Hoodie & Daisy Clips",
+    "palette": [
+      "#FFCCAB",
+      "#F88254",
+      "#FFE9C5",
+      "#4C7198",
+      "#FFE260"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [],
+    "gags_catalog": []
+  }
+]

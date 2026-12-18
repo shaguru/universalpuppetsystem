@@ -1,0 +1,279 @@
+[
+  {
+    "id": "04",
+    "slug": "04_vua_hung",
+    "ip": "VanTich",
+    "name": "VUA HÙNG",
+    "subtitle": "The king",
+    "palette": [
+      "#FBDCCA",
+      "#FEDD1E",
+      "#F9F1E2",
+      "#203F7F",
+      "#5240AC"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_scroll",
+        "label": "Royal decree",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "07",
+    "slug": "07_cam",
+    "ip": "VanTich",
+    "name": "CÁM",
+    "subtitle": "The stepsister",
+    "palette": [
+      "#FBDCCA",
+      "#2E2A29",
+      "#DB3A3F",
+      "#EE2D25",
+      "#31D9DA",
+      "#905B24",
+      "#9CE2E9"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_fish",
+        "label": "Little goldfish",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "11",
+    "slug": "11_chan_tinh",
+    "ip": "VanTich",
+    "name": "CHẰN TINH",
+    "subtitle": "The monster",
+    "palette": [
+      "#A55594",
+      "#61D661",
+      "#B3BBD2",
+      "#F3EB2E"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_fruit",
+        "label": "Dragon fruit",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "13",
+    "slug": "13_thach_sanh",
+    "ip": "VanTich",
+    "name": "THẠCH SANH",
+    "subtitle": "The woodcutter",
+    "palette": [
+      "#FBDCCA",
+      "#422424",
+      "#36BD82",
+      "#CDAF60",
+      "#9E4139"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_leaf",
+        "label": "Forest leaf",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "14",
+    "slug": "14_khoai",
+    "ip": "VanTich",
+    "name": "KHOAI",
+    "subtitle": "The farmhand",
+    "palette": [
+      "#FBDCCA",
+      "#2F5AA9",
+      "#462009",
+      "#5AB54E",
+      "#B88E30"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_sprout",
+        "label": "Bamboo sprig",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "15",
+    "slug": "15_an_tiem",
+    "ip": "VanTich",
+    "name": "AN TIÊM",
+    "subtitle": "The island farmer",
+    "palette": [
+      "#FBDCCA",
+      "#353535",
+      "#F53F3E",
+      "#6DE383",
+      "#B4EBBC"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_melon",
+        "label": "Watermelon slice",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "18",
+    "slug": "18_ong_but",
+    "ip": "VanTich",
+    "name": "ÔNG BỤT",
+    "subtitle": "The immortal",
+    "palette": [
+      "#FBDCCA",
+      "#FFF8EE",
+      "#AB88A1",
+      "#FFCE35"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_whisk",
+        "label": "Cloud whisk",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_cloud",
+        "label": "Golden cloud",
+        "default_on": false
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "slug": "21_trung_trac",
+    "ip": "VanTich",
+    "name": "TRƯNG TRẮC",
+    "subtitle": "The queen",
+    "palette": [
+      "#FBDBCB",
+      "#2E2A29",
+      "#D7342D",
+      "#F8DF20",
+      "#F89B3E"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_banner",
+        "label": "Royal pennant",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "23",
+    "slug": "23_cuoi",
+    "ip": "VanTich",
+    "name": "CUỘI",
+    "subtitle": "The moon boy",
+    "palette": [
+      "#FBDCCA",
+      "#7F5966",
+      "#FF972A",
+      "#5F2201",
+      "#731537",
+      "#EFF2A3"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_moon",
+        "label": "Moon lantern",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  },
+  {
+    "id": "24",
+    "slug": "24_em_khe",
+    "ip": "VanTich",
+    "name": "EM KHẾ",
+    "subtitle": "The younger brother",
+    "palette": [
+      "#FBDCCA",
+      "#353535",
+      "#F69D15",
+      "#F54B3C",
+      "#02D4BB"
+    ],
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_starfruit",
+        "label": "Starfruit",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": []
+  }
+]

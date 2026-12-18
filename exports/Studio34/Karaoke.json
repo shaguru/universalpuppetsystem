@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "frames": 96,
+  "fps": 24,
+  "actors": [
+    {
+      "base": {
+        "character": "mla_s43_underground_dj",
+        "view": "three_quarter",
+        "cycle": "act_bounce_to_bass",
+        "speed": 1,
+        "flip": false,
+        "enable": [
+          "prop_neighbors_43"
+        ]
+      },
+      "tracks": {},
+      "speech": {},
+      "root": {
+        "x": {
+          "0": 285
+        },
+        "y": {
+          "0": 647
+        },
+        "scale": {
+          "0": 0.37
+        }
+      }
+    },
+    {
+      "base": {
+        "character": "mla_s13_boba_barista",
+        "view": "front",
+        "cycle": "act_shoulder_groove",
+        "speed": 1,
+        "flip": true,
+        "enable": [
+          "prop_neighbors_13"
+        ]
+      },
+      "tracks": {},
+      "speech": {},
+      "root": {
+        "x": {
+          "0": 1001
+        },
+        "y": {
+          "0": 636
+        },
+        "scale": {
+          "0": 0.37
+        }
+      }
+    },
+    {
+      "base": {
+        "character": "mla_s35_drunk_karaoke_uncle",
+        "view": "front",
+        "cycle": "act_happy_feet",
+        "speed": 1,
+        "flip": false,
+        "enable": [
+          "prop_neighbors_35"
+        ]
+      },
+      "tracks": {
+        "mouth": {
+          "0": "mouth_a",
+          "6": "mouth_mbp",
+          "12": "mouth_ei",
+          "18": "mouth_o",
+          "24": "mouth_smile",
+          "30": "mouth_fv",
+          "36": "mouth_shout",
+          "42": "mouth_a",
+          "48": "mouth_mbp",
+          "54": "mouth_ei",
+          "60": "mouth_o",
+          "66": "mouth_smile",
+          "72": "mouth_fv",
+          "78": "mouth_shout",
+          "84": "mouth_a",
+          "90": "mouth_mbp"
+        }
+      },
+      "speech": {},
+      "root": {
+        "x": {
+          "0": 642
+        },
+        "y": {
+          "0": 681
+        },
+        "scale": {
+          "0": 0.488
+        }
+      },
+      "actions": [
+        {
+          "at": 52,
+          "cycle": "victory_dance",
+          "source": 0,
+          "speed": 1
+        }
+      ]
+    }
+  ],
+  "backdrop": "/backdrops/MyLittleAsians/04_Food_Markets/39_Karaoke_KTV_Lounge.jpg",
+  "music": {
+    "mood": "comedy",
+    "key": 5,
+    "bpm": 120,
+    "seed": 180,
+    "form": "theme",
+    "timbre": "reed",
+    "swing": 23,
+    "frames": 96,
+    "gain": 66,
+    "source": 48,
+    "sourceFrames": 144
+  }
+}

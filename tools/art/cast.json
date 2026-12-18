@@ -1,0 +1,213 @@
+[
+  {
+    "id": "01",
+    "slug": "01_thuy_tinh",
+    "ip": "VanTich",
+    "name": "THUỶ TINH",
+    "subtitle": "Sea God · 'Ông Hoàng FA' (1.9H Chubby A-Frame)",
+    "palette": [
+      "#88EDF0",
+      "#4C73FC",
+      "#F97B40",
+      "#3253BA",
+      "#F3EB2D"
+    ],
+    "head_to_body_ratio": 1.883,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_trident",
+        "label": "Sea Trident",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_water_puddle",
+        "label": "Water Splash Puddle",
+        "default_on": true
+      },
+      {
+        "key": "gag_fa_cloud",
+        "label": "FA Raincloud",
+        "default_on": false
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "slug": "02_my_nuong",
+    "ip": "VanTich",
+    "name": "MỴ NƯƠNG",
+    "subtitle": "Royal Princess · 'Bánh Bèo Rich Kid' (1.9H Bell A-Gown)",
+    "palette": [
+      "#FBDCCA",
+      "#2E2A29",
+      "#F9DF1C",
+      "#FAEEF2",
+      "#F5588D",
+      "#CF1A3B"
+    ],
+    "head_to_body_ratio": 1.845,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_blossom",
+        "label": "Royal Peach Blossom",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_rich_sparkles",
+        "label": "Rich Princess Sparkles",
+        "default_on": true
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "slug": "08_au_co",
+    "ip": "VanTich",
+    "name": "ÂU CƠ",
+    "subtitle": "Fairy Matriarch · 'Camera Chạy Bằng Cơm' (1.9H Plump A-Gown)",
+    "palette": [
+      "#FBDCCA",
+      "#292826",
+      "#E45FAE",
+      "#F3E932",
+      "#49D7A5",
+      "#F2EEC9"
+    ],
+    "head_to_body_ratio": 1.852,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_egg_pouch",
+        "label": "100-Eggs Basket",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_cctv_radar",
+        "label": "Auntie CCTV Radar",
+        "default_on": false
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "slug": "09_long_quan",
+    "ip": "VanTich",
+    "name": "LẠC LONG QUÂN",
+    "subtitle": "Sea Dragon Lord · 'Con Rồng Cháu Tiên' (1.9H Chubby A-Frame)",
+    "palette": [
+      "#FBDBCA",
+      "#2E2A29",
+      "#2F9E2E",
+      "#EF3636",
+      "#F3EB2F"
+    ],
+    "head_to_body_ratio": 1.88,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_dragon_pearl",
+        "label": "Sea Dragon Orb",
+        "attach_bone": "hand_l",
+        "default_on": false
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_dragon_wave",
+        "label": "Cresting Dragon Wave",
+        "default_on": true
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "slug": "10_son_tinh",
+    "ip": "VanTich",
+    "name": "SƠN TINH",
+    "subtitle": "Mountain God · 'Tổng Tài Cringe Boy' (1.9H Chubby A-Frame)",
+    "palette": [
+      "#FBDCCA",
+      "#2E2A29",
+      "#59BA47",
+      "#EF3536",
+      "#F3EB2E"
+    ],
+    "head_to_body_ratio": 1.886,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_mountain",
+        "label": "Tản Viên Mountain",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_face_mask",
+        "label": "2D Board White Face Mask",
+        "default_on": false
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "slug": "16_giong",
+    "ip": "VanTich",
+    "name": "THÁNH GIÓNG",
+    "subtitle": "Mecha Bamboo Hero · 'Phù Đổng Thiên Vương' (1.9H Chubby A-Frame)",
+    "palette": [
+      "#FBDCCA",
+      "#3A75DD",
+      "#8AEBF1",
+      "#F17A3E",
+      "#A6D435"
+    ],
+    "head_to_body_ratio": 1.878,
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_bamboo_staff",
+        "label": "Bamboo Staff",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [
+      {
+        "key": "gag_mecha_aura",
+        "label": "Iron-Horse Tech Aura",
+        "default_on": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,974 @@
+[
+  {
+    "id": "25",
+    "slug": "25_cong_chua_lieu_hanh",
+    "name": "CÔNG CHÚA LIỄU HẠNH",
+    "ip": "VanTich",
+    "subtitle": "Folk belief",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "cong-chua-lieu-hanh",
+    "design": 1
+  },
+  {
+    "id": "26",
+    "slug": "26_tho_cong",
+    "name": "THỔ CÔNG",
+    "ip": "VanTich",
+    "subtitle": "Folk belief",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_2",
+        "label": "Incense bowl",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "tho-cong",
+    "design": 2
+  },
+  {
+    "id": "27",
+    "slug": "27_tho_ky",
+    "name": "THỔ KỲ",
+    "ip": "VanTich",
+    "subtitle": "Folk belief",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_3",
+        "label": "Rice jar",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "tho-ky",
+    "design": 3
+  },
+  {
+    "id": "28",
+    "slug": "28_tho_dia",
+    "name": "THỔ ĐỊA",
+    "ip": "VanTich",
+    "subtitle": "Folk belief",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_4",
+        "label": "Fan",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "tho-dia",
+    "design": 4
+  },
+  {
+    "id": "06",
+    "slug": "06_chim_la",
+    "name": "CHIM LẠ",
+    "ip": "VanTich",
+    "subtitle": "Folktales",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "chim-la",
+    "design": 5,
+    "kind": "bird"
+  },
+  {
+    "id": "03",
+    "slug": "03_tam",
+    "name": "TẤM",
+    "ip": "VanTich",
+    "subtitle": "Folktales",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "tam",
+    "design": 6
+  },
+  {
+    "id": "05",
+    "slug": "05_dieu_tinh",
+    "name": "ĐIỂU TINH",
+    "ip": "VanTich",
+    "subtitle": "Folktales",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "dieu-tinh",
+    "design": 7,
+    "kind": "bird"
+  },
+  {
+    "id": "32",
+    "slug": "32_ba_trieu",
+    "name": "BÀ TRIỆU · TRIỆU THỊ TRINH",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ba-trieu",
+    "design": 8
+  },
+  {
+    "id": "33",
+    "slug": "33_bui_thi_xuan",
+    "name": "BÙI THỊ XUÂN",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "bui-thi-xuan",
+    "design": 9
+  },
+  {
+    "id": "34",
+    "slug": "34_ho_xuan_huong",
+    "name": "HỒ XUÂN HƯƠNG",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_10",
+        "label": "Ink brush",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "ho-xuan-huong",
+    "design": 10
+  },
+  {
+    "id": "35",
+    "slug": "35_le_loi",
+    "name": "LÊ LỢI",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "le-loi",
+    "design": 11
+  },
+  {
+    "id": "36",
+    "slug": "36_le_dai_hanh",
+    "name": "LÊ ĐẠI HÀNH",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "le-dai-hanh",
+    "design": 12
+  },
+  {
+    "id": "37",
+    "slug": "37_ly_nam_de",
+    "name": "LÝ NAM ĐẾ",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_13",
+        "label": "Edict",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "ly-nam-de",
+    "design": 13
+  },
+  {
+    "id": "38",
+    "slug": "38_mai_hac_de",
+    "name": "MAI HẮC ĐẾ",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "mai-hac-de",
+    "design": 14
+  },
+  {
+    "id": "39",
+    "slug": "39_nguyen_trai",
+    "name": "NGUYỄN TRÃI",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_15",
+        "label": "Scroll",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "nguyen-trai",
+    "design": 15
+  },
+  {
+    "id": "40",
+    "slug": "40_ngo_quyen",
+    "name": "NGÔ QUYỀN",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ngo-quyen",
+    "design": 16
+  },
+  {
+    "id": "41",
+    "slug": "41_pham_ngu_lao",
+    "name": "PHẠM NGŨ LÃO",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "pham-ngu-lao",
+    "design": 17
+  },
+  {
+    "id": "42",
+    "slug": "42_trieu_viet_vuong",
+    "name": "TRIỆU VIỆT VƯƠNG",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "trieu-viet-vuong",
+    "design": 18
+  },
+  {
+    "id": "43",
+    "slug": "43_trung_nhi",
+    "name": "TRƯNG NHỊ",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "trung-nhi",
+    "design": 19
+  },
+  {
+    "id": "44",
+    "slug": "44_tran_hung_dao",
+    "name": "TRẦN HƯNG ĐẠO",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "tran-hung-dao",
+    "design": 20
+  },
+  {
+    "id": "45",
+    "slug": "45_dinh_bo_linh",
+    "name": "ĐINH BỘ LĨNH",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "dinh-bo-linh",
+    "design": 21
+  },
+  {
+    "id": "20",
+    "slug": "20_my_chau",
+    "name": "MỴ CHÂU",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "my-chau",
+    "design": 22
+  },
+  {
+    "id": "22",
+    "slug": "22_than_tru_troi",
+    "name": "THẦN TRỤ TRỜI",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "than-tru-troi",
+    "design": 23
+  },
+  {
+    "id": "48",
+    "slug": "48_trong_thuy",
+    "name": "TRỌNG THỦY",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "trong-thuy",
+    "design": 24
+  },
+  {
+    "id": "49",
+    "slug": "49_anh_linh",
+    "name": "ANH LÍNH",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "anh-linh",
+    "design": 25
+  },
+  {
+    "id": "12",
+    "slug": "12_cu_rua",
+    "name": "CỤ RÙA",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "cu-rua",
+    "design": 26
+  },
+  {
+    "id": "51",
+    "slug": "51_ga_cao",
+    "name": "GÀ CÁO",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ga-cao",
+    "design": 27,
+    "kind": "bird"
+  },
+  {
+    "id": "52",
+    "slug": "52_ke_tinh",
+    "name": "KÊ TINH",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ke-tinh",
+    "design": 28
+  },
+  {
+    "id": "19A",
+    "slug": "19_team_bim_red",
+    "name": "TEAM BỈM · ĐỎ",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "team-bim",
+    "design": 29
+  },
+  {
+    "id": "19B",
+    "slug": "19_team_bim_gold",
+    "name": "TEAM BỈM · VÀNG",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "team-bim",
+    "design": 29
+  },
+  {
+    "id": "19C",
+    "slug": "19_team_bim_blue",
+    "name": "TEAM BỈM · XANH",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "team-bim",
+    "design": 29
+  },
+  {
+    "id": "17",
+    "slug": "17_tien_ho",
+    "name": "TIÊN HỒ",
+    "ip": "VanTich",
+    "subtitle": "Studio ensemble",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_30",
+        "label": "Lucky coin",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "tien-ho",
+    "design": 30
+  },
+  {
+    "id": "55",
+    "slug": "55_ngua_sat_giong",
+    "name": "NGỰA SẮT THÁNH GIÓNG",
+    "ip": "VanTich",
+    "subtitle": "Companion",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ngua-sat-giong",
+    "design": 31,
+    "kind": "quadruped"
+  },
+  {
+    "id": "56",
+    "slug": "56_voi_hai_ba_trung",
+    "name": "VOI HAI BÀ TRƯNG",
+    "ip": "VanTich",
+    "subtitle": "Companion",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "voi-hai-ba-trung",
+    "design": 32,
+    "kind": "quadruped"
+  },
+  {
+    "id": "57",
+    "slug": "57_voi_chin_nga",
+    "name": "VOI CHÍN NGÀ",
+    "ip": "VanTich",
+    "subtitle": "Companion",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "voi-chin-nga",
+    "design": 33,
+    "kind": "quadruped"
+  },
+  {
+    "id": "58",
+    "slug": "58_ngua_chin_hong_mao",
+    "name": "NGỰA CHÍN HỒNG MAO",
+    "ip": "VanTich",
+    "subtitle": "Companion",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ngua-chin-hong-mao",
+    "design": 34,
+    "kind": "quadruped"
+  },
+  {
+    "id": "59",
+    "slug": "59_ga_chin_cua",
+    "name": "GÀ CHÍN CỰA",
+    "ip": "VanTich",
+    "subtitle": "Companion",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "ga-chin-cua",
+    "design": 35,
+    "kind": "bird"
+  },
+  {
+    "id": "60",
+    "slug": "60_quang_trung",
+    "name": "QUANG TRUNG · NGUYỄN HUỆ",
+    "ip": "VanTich",
+    "subtitle": "History",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "quang-trung",
+    "design": 36
+  },
+  {
+    "id": "61",
+    "slug": "61_an_duong_vuong",
+    "name": "AN DƯƠNG VƯƠNG",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [],
+    "gags_catalog": [],
+    "atlas": "an-duong-vuong",
+    "design": 37
+  },
+  {
+    "id": "62",
+    "slug": "62_ly_thong",
+    "name": "LÝ THÔNG",
+    "ip": "VanTich",
+    "subtitle": "Folktales",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_38",
+        "label": "Wine jar",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "ly-thong",
+    "design": 38
+  },
+  {
+    "id": "63",
+    "slug": "63_lang_lieu",
+    "name": "LANG LIÊU",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_39",
+        "label": "Bánh chưng",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "lang-lieu",
+    "design": 39
+  },
+  {
+    "id": "64",
+    "slug": "64_chu_dong_tu",
+    "name": "CHỬ ĐỒNG TỬ",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_40",
+        "label": "Bamboo",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "chu-dong-tu",
+    "design": 40
+  },
+  {
+    "id": "65",
+    "slug": "65_tien_dung",
+    "name": "TIÊN DUNG",
+    "ip": "VanTich",
+    "subtitle": "Myths & legends",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_41",
+        "label": "Parasol",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "tien-dung",
+    "design": 41
+  },
+  {
+    "id": "66",
+    "slug": "66_chi_hang",
+    "name": "CHỊ HẰNG",
+    "ip": "VanTich",
+    "subtitle": "Companion",
+    "views": [
+      "front",
+      "three_quarter"
+    ],
+    "palette": [
+      "#ffccab",
+      "#382337",
+      "#ffce21"
+    ],
+    "props_catalog": [
+      {
+        "key": "prop_atlas_42",
+        "label": "Moon rabbit",
+        "attach_bone": "hand_l",
+        "default_on": true
+      }
+    ],
+    "gags_catalog": [],
+    "atlas": "chi-hang",
+    "design": 42
+  }
+]

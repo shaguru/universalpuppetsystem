@@ -1,0 +1,139 @@
+{
+  "fps": 24,
+  "clips": [
+    {
+      "character": "04_vua_hung",
+      "cycle": "talk_vietnamese",
+      "seconds": 1.5,
+      "angles": {
+        "head_base": -5
+      },
+      "end_angles": {
+        "head_base": 6
+      }
+    },
+    {
+      "character": "07_cam",
+      "view": "three_quarter",
+      "cycle": "walk_sneak",
+      "seconds": 1.5,
+      "switches": {
+        "eye": "eye_half"
+      }
+    },
+    {
+      "character": "11_chan_tinh",
+      "cycle": "walk_strut",
+      "seconds": 1.5,
+      "switches": {
+        "eye": "eye_angry",
+        "mouth": "mouth_rest"
+      }
+    },
+    {
+      "character": "13_thach_sanh",
+      "cycle": "laugh_bounce",
+      "seconds": 1.5,
+      "switches": {
+        "mouth": "mouth_rest"
+      }
+    },
+    {
+      "character": "14_khoai",
+      "view": "three_quarter",
+      "cycle": "run_hero",
+      "seconds": 1.5
+    },
+    {
+      "character": "15_an_tiem",
+      "cycle": "walk_happy",
+      "seconds": 1.5
+    },
+    {
+      "character": "18_ong_but",
+      "enable": [
+        "gag_cloud",
+        "prop_whisk"
+      ],
+      "switches": {
+        "hand_l": "hand_grip",
+        "brow": "brow_neutral"
+      },
+      "cycle": "talk_vietnamese",
+      "seconds": 1.5,
+      "angles": {
+        "arm_upper_l": -65,
+        "arm_fore_l": -42,
+        "hand_l": 88,
+        "head_base": 6
+      },
+      "end_angles": {
+        "arm_upper_l": -74,
+        "arm_fore_l": -41,
+        "hand_l": 97,
+        "head_base": -6
+      }
+    },
+    {
+      "character": "21_trung_trac",
+      "view": "three_quarter",
+      "cycle": "walk_strut",
+      "seconds": 1.5
+    },
+    {
+      "character": "23_cuoi",
+      "cycle": "victory_dance",
+      "seconds": 1.5
+    },
+    {
+      "character": "24_em_khe",
+      "pose": "wave_hello",
+      "seconds": 0.5,
+      "angles": {
+        "head_base": -8,
+        "hand_r": -26
+      },
+      "end_angles": {
+        "head_base": 5,
+        "hand_r": 24
+      },
+      "switches": {
+        "mouth": "mouth_rest"
+      }
+    },
+    {
+      "character": "24_em_khe",
+      "pose": "wave_hello",
+      "seconds": 0.5,
+      "angles": {
+        "head_base": 5,
+        "hand_r": 24
+      },
+      "end_angles": {
+        "head_base": 8,
+        "hand_r": -26
+      },
+      "switches": {
+        "mouth": "mouth_rest",
+        "eye": "eye_happy"
+      }
+    },
+    {
+      "character": "24_em_khe",
+      "pose": "wave_hello",
+      "seconds": 0.5,
+      "angles": {
+        "head_base": 8,
+        "hand_r": -26
+      },
+      "end_angles": {
+        "head_base": 3,
+        "hand_r": 12
+      },
+      "switches": {
+        "mouth": "mouth_rest",
+        "eye": "eye_happy"
+      }
+    }
+  ]
+}

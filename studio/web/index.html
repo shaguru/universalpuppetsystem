@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Universal 2D Puppet Studio — Vạn Tích · MyLittleAsians</title>
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/workspace.css"><link rel="stylesheet" href="/direct.css"><link rel="stylesheet" href="/artist.css">
+</head>
+<body>
+  <div class="studio-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge">V4.3.1</span>
+        <div>
+          <h1 class="brand-title">Puppet Studio</h1>
+          <p class="brand-sub">Universal 2D</p>
+        </div>
+      </div>
+
+      <nav class="modeBar" aria-label="Workspace">
+        <button id="modeCast" data-mode="cast" aria-pressed="true">Cast</button>
+        <button id="modeMotion" data-mode="motion">Animate</button>
+        <button id="modeDirect" data-mode="direct">Direct</button>
+        <button id="modeAudio" data-mode="audio">Audio</button>
+        <button id="modeMusic" data-mode="music">Music</button>
+        <button id="openArt">Art Studio</button>
+        <button id="openCreator">✦ Creator</button>
+      </nav>
+      <div class="quickAudio"><button class="mini-btn" id="openMic" title="Record or transform a voice">● Mic</button><button class="mini-btn" id="openVoice" disabled>Voice</button></div>
+      <button id="layoutMenu" class="mini-btn" popovertarget="layoutOptions">Panels ↗</button>
+      <div id="layoutOptions" popover="auto"><b>Move to another window</b><div id="panelList"></div><button id="dockAll">Dock all panels</button></div>
+      <div class="projectTools">
+        <select id="examples" aria-label="Try an example scene">
+          <option value="">Example scenes…</option>
+          <option value="Lunchbox">MLA · The missing lunch box</option>
+          <option value="StudioTour">MLA · Directing a scene</option>
+          <option value="Brake">MLA · Stop &amp; settle</option>
+          <option value="Parade">Vạn Tích · Village parade</option>
+          <option value="Karaoke">MLA · Karaoke night</option>
+          <option value="Comedy_scene">MLA · Dialogue &amp; music</option>
+        </select>
+        <button id="projectOpen" title="Open a scene or take JSON">Open</button>
+        <button id="projectSave" title="Save JSON · Ctrl + S">Save</button>
+        <button id="openAgent" aria-controls="assistant" aria-expanded="false">✦ Assistant</button>
+        <button id="openGuide" title="Search the artist guide · F1">Help</button>
+        <button id="openExport" aria-haspopup="dialog" title="Render a movie, image or PNG sequence">Export ↗</button>
+      </div>
+      <div class="topbar-controls">
+        <div class="segmented" role="group" aria-label="Puppet angle">
+          <button type="button" class="seg-btn active" data-view="front">Front View</button>
+          <button type="button" class="seg-btn" data-view="three_quarter">3/4 View</button>
+        </div>
+
+        <button type="button" id="btnFlip" class="tool-btn" aria-pressed="false" title="Mirror horizontal facing">Flip L/R</button>
+        <button type="button" id="btnWeld" class="tool-btn active" aria-pressed="true" title="Toggle Two-Pass Line/Fill Seam Welding">Two-Pass Weld: ON</button>
+        <button type="button" id="btnXray" class="tool-btn" aria-pressed="false" title="Show Concentric Joint Sockets and Bone Axes">X-Ray Sockets</button>
+        <button type="button" id="btnOnion" class="tool-btn" aria-pressed="false" title="Ghost previous motion phase">Onion Skin</button>
+        <button type="button" id="btnTwos" class="tool-btn" aria-pressed="false" title="Quantize playback to 12fps animation twos">12fps Twos</button>
+        <button id="fxMenu" class="tool-btn" popovertarget="fxOptions">Motion FX</button>
+        <div id="fxOptions" popover="auto">
+          <header><strong>Motion FX</strong><button class="mini-btn" id="fxReset">Reset</button></header>
+          <p>Applies to the whole cast. Saved with the project.</p>
+          <label><input type="checkbox" id="fx_spring"> Squash &amp; stretch</label>
+          <fieldset id="fxSpring">
+            <label>Squash<input id="fx_squash" type="range" min="0" max="150" step="1"><output id="fx_squash_out"></output></label>
+            <label>Sway<input id="fx_sway" type="range" min="0" max="150" step="1"><output id="fx_sway_out"></output></label>
+            <label>Settle<input id="fx_settle" type="range" min="8" max="28" step="1"><output id="fx_settle_out"></output></label>
+          </fieldset>
+          <p>Upper bodies react to steps, landings and stops. Feet follow the original animation.</p>
+          <label><input type="checkbox" id="fx_blur"> Motion blur</label>
+          <fieldset id="fxBlur">
+            <label>Shutter<input id="fx_shutter" type="range" min="30" max="360" step="1"><output id="fx_shutter_out"></output></label>
+            <label><input id="fxPreview" type="checkbox" checked> Preview blur on stage</label>
+          </fieldset>
+          <p>Turn off preview for faster playback. Exports still use five samples per frame.</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" id="btnOpenQa" class="action-btn secondary">Rust Joint QA</button>
+      </div>
+    </header>
+
+    <!-- LEFT SIDEBAR: CROSS-IP CHARACTER ROSTER & POSE/MOTION LIBRARY -->
+    <aside class="left-panel">
+      <section class="panel-block cast-pane">
+        <div class="block-head">
+          <h2>Cast</h2><button data-pop="cast" class="detach" title="Detach cast">↗</button><button id="expandCast" class="mini-btn" title="Give the whole library to the cast" aria-pressed="false">Expand</button>
+          <select id="ipFilter" aria-label="Filter by IP">
+            <option value="ALL">All IPs</option><option value="Custom">Saved</option>
+            <option value="VanTich" selected>Vạn Tích</option>
+            <option value="MyLittleAsians">MyLittleAsians</option>
+            
+            
+            
+          </select>
+        </div>
+        <div class="castSearch"><input type="search" placeholder="Find cast…" aria-label="Find cast" id="castSearch"><button class="mini-btn" id="castAll" title="Search all collections">All</button></div>
+        <select id="castGroup" aria-label="Cast shortcuts"><option value="">All roles in collection</option><option value="support">MLA · Supporting cast</option><option value="animals">Vạn Tích · Creatures</option><option value="people">Hide creatures</option></select><small class="sub-label">Ctrl + click to add actors</small>
+        <div id="charList" class="char-list" role="listbox" aria-label="Characters"></div>
+      </section>
+
+      <div class="motion-pane">
+      <section class="panel-block">
+        <div class="block-head">
+          <h2>Motion</h2><button data-pop="motion" class="detach" title="Detach motion library">↗</button>
+          <span class="pill" id="activeModeTag">CYCLE</span>
+        </div>
+        <div id="cycleList" class="preset-grid"></div>
+      </section>
+
+      <section class="panel-block">
+        <div class="block-head">
+          <h2>Poses</h2>
+          <select id="poseCatFilter" aria-label="Filter pose category">
+            <option value="ALL">All Categories</option>
+          </select>
+        </div>
+        <div id="poseList" class="preset-grid"></div>
+      </section>
+      </div>
+      <section id="directPane" class="workPane" hidden></section>
+      <section id="audioPane" class="workPane" hidden></section>
+      <section id="musicPane" class="workPane" hidden></section>
+      <div id="libraryGrip" role="separator" aria-label="Resize cast and motion library" aria-orientation="vertical" aria-valuemin="300" tabindex="0" title="Drag to resize · Double-click to reset"></div>
+    </aside>
+
+    <!-- CENTER STAGE: INTERACTIVE PUPPET VIEWPORT + TIMELINE -->
+    <main class="stage-area">
+      <div class="stage-hud">
+        <div class="hud-left">
+          <button data-pop="stage" class="detach" title="Detach viewer">↗</button> <strong id="hudCharName">Loading...</strong>
+          <span id="hudCharMeta" class="hud-meta"></span><span id="shotLocation" class="hud-meta" title="Timed set · edit under Direct → Camera" hidden></span>
+        </div>
+        <div class="hud-right">
+          <label for="bgSelect" class="hud-label">Backdrop</label>
+          <select id="bgSelect" aria-label="Backdrop">
+            <option value="studio">Dark Studio Grid</option>
+            <option value="paper" selected>Cream Artboard</option>
+            <option value="village">Vạn Tích River Day</option>
+            <option value="checker">Alpha Checker</option>
+          </select>
+          <button id="browseSets" class="mini-btn" disabled>Browse sets</button>
+          <button id="stageFocus" class="mini-btn" title="Toggle side panels · G" aria-pressed="false">Focus</button>
+          <button id="sceneMode" class="mini-btn" title="Open a scene to move actors, zoom and work outside the frame">Scene · zoom &amp; pan</button>
+          <button id="keysHelp" class="mini-btn" title="Keyboard shortcuts · ?">Keys</button>
+          <button type="button" id="btnResetView" class="mini-btn">Reset Pose</button>
+        </div>
+        <div id="viewTools" role="group" aria-label="Scene viewer" hidden>
+          <button id="workView" title="See and move actors outside the picture · V">Work</button>
+          <button id="cameraView" title="Preview the exact camera crop · V">Camera</button>
+          <button id="viewMinus" aria-label="Zoom viewer out">−</button>
+          <button id="viewReset" title="Reset the work area · 0 outside Direct">78%</button>
+          <button id="viewPlus" aria-label="Zoom viewer in">+</button>
+          <button id="panView" title="Drag to pan, or hold the middle mouse button">Pan</button>
+          <button id="fitActors" title="Fit the frame and all actors · A">Fit all</button>
+          <button id="findActor" title="Center the viewer on this actor · H">Find actor</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="stageCanvas"></canvas>
+        <button id="lostActor" title="Find this actor without moving it" hidden></button>
+        <div id="emptyCast" hidden><b>Empty stage</b> Choose the first actor from Cast. <button class="mini-btn" id="restoreCast">Restore cast</button></div>
+        <div class="canvas-hint">Drag a limb to pose. Press W for scene tools and zoom.</div>
+      </div>
+
+      <div class="timeline-bar">
+        <button type="button" id="btnPlay" class="play-btn" aria-label="Play or pause animation">Pause</button>
+        <div class="scrubber-group">
+          <div class="slider-header">
+            <label for="phaseSlider">Cycle Phase</label>
+            <span id="phaseReadout">0%</span>
+          </div>
+          <input type="range" id="phaseSlider" min="0" max="100" step="0.5" value="0">
+        </div>
+        <div class="speed-group">
+          <div class="slider-header">
+            <label for="speedSlider">Speed</label>
+            <span id="speedReadout">1.0x</span>
+          </div>
+          <input type="range" id="speedSlider" min="0.2" max="2.0" step="0.1" value="1.0">
+        </div>
+      </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR: EXPRESSIONS, VIETNAMESE LIP-SYNC, HANDS, PROPS & JOINT SLIDERS -->
+    <aside class="right-panel">
+      <section class="panel-block dialogue">
+        <div class="block-head"><h2>Animation layers</h2><button data-pop="layers" class="detach" title="Detach animation layers">↗</button><button class="mini-btn" id="editorToggle">Open timeline</button></div>
+        <div class="editRow"><button id="pickVoice" class="mini-btn">Import audio</button><label id="appendSetting" hidden title="Clear this to replace the selected recording"><input type="checkbox" id="appendFile" checked> Add as new line</label>
+          <button id="generate" class="mini-btn" disabled>Generate lip sync</button></div>
+        <input type="file" id="voiceFile" accept=".mp3,.wav" hidden>
+        <div class="editRow settings">
+          <label>Strength<input id="strength" type="number" min="0" max="2" step=".1" value="1"></label>
+          <label>Hold<input id="hold" type="number" min="1" max="12" value="2"></label>
+          <label>Lead<input id="lead" type="number" min="-12" max="12" value="1"></label>
+        </div>
+        <div class="editRow"><button id="newTake" class="mini-btn">New</button><button id="loadTake" class="mini-btn">Open JSON</button><button id="saveTake" class="mini-btn">Save JSON</button></div>
+        <input type="file" id="takeFile" accept=".json" hidden>
+        <div id="editStatus" role="status">Open the timeline to key a pose or cycle.</div>
+      </section>
+
+      <section class="panel-block">
+        <div class="block-head">
+          <h2>Mouth · 14 shapes</h2>
+        </div>
+        <div class="lipsync-box">
+          <input type="text" id="lipText" value="Xin chào Mỵ Nương, Thủy Tinh mãi đỉnh!" aria-label="Vietnamese dialogue line to lip-sync">
+          <button type="button" id="btnSpeakText" class="action-btn primary small">Animate Line</button>
+        </div>
+        <div id="mouthSwitches" class="chip-grid"></div>
+      </section>
+
+      <section class="panel-block">
+        <div class="block-head">
+          <h2>Eyes (6) &amp; Brows (3)</h2>
+        </div>
+        <div class="sub-label">Eyes</div>
+        <div id="eyeSwitches" class="chip-grid"></div>
+        <div class="sub-label">Brows</div>
+        <div id="browSwitches" class="chip-grid"></div>
+      </section>
+
+      <section class="panel-block">
+        <div class="block-head">
+          <h2>Hands &amp; Props</h2>
+        </div>
+        <div class="hand-row">
+          <div>
+            <label for="handLSelect" class="sub-label">Near / Left Hand</label>
+            <select id="handLSelect"></select>
+          </div>
+          <div>
+            <label for="handRSelect" class="sub-label">Far / Right Hand</label>
+            <select id="handRSelect"></select>
+          </div>
+        </div>
+        <div id="propToggles" class="toggle-list"></div>
+      </section>
+
+      <section class="panel-block">
+        <div class="block-head">
+          <h2>Joint Angles</h2>
+          <button type="button" id="btnZeroJoints" class="mini-btn">0° Rest</button>
+        </div>
+        <div id="boneSliders" class="slider-list"></div>
+      </section>
+    </aside>
+      <section id="editor" hidden>
+        <div id="dockGrip" role="separator" aria-orientation="horizontal" aria-label="Resize tracks" tabindex="0" title="Drag to resize tracks. Double click to reset."></div>
+        <div id="sceneBar" class="editRow" hidden>
+         <select id="actors" aria-label="Active actor"></select>
+         <button class="mini-btn" id="moveTool">W Move</button><button class="mini-btn" id="scaleTool">S Scale</button><button class="mini-btn" id="poseTool">Q Pose</button>
+         <label><input type="number" min="10" max="200" id="actorScale" aria-label="Scale percent">%</label>
+         <button class="mini-btn" id="backward">Back</button><button class="mini-btn" id="forward">Front</button><button class="mini-btn" id="dropActor" title="Remove the selected actor">Remove</button><button class="mini-btn" id="clearCast" title="Empty the stage and keep your set and score">Clear cast</button>
+         <label>Voice start <input type="number" min="0" max="7199" id="offset" value="0" title="Start frame"></label>
+         <button id="after" class="mini-btn">After others</button>
+        </div>
+        <div class="editRow">
+         <button data-pop="timeline" class="detach" title="Detach timeline">↗</button><button class="mini-btn" id="takePlay">Play take</button>
+         <button class="mini-btn" id="prevKey" title="Previous actor key · Alt + Left">◀◆</button><button class="mini-btn" id="nextKey" title="Next actor key · Alt + Right">◆▶</button><button class="mini-btn" id="prevF" title="Previous frame">◀</button>
+         <output id="frameNow" title="Go to frame"></output><input type="number" min="0" max="7199" id="jumpFrame" hidden aria-label="Go to frame">
+         <button class="mini-btn" id="nextF" title="Next frame">▶</button>
+         <label>Frames <input id="frames" type="number" min="2" max="7200" value="96"></label>
+         <span id="sourceName"></span>
+         <button class="mini-btn" id="voiceNotes" hidden title="Create local speech and lip sync from dialogue notes using each actor’s saved voice">Generate voices</button>
+         <span id="playNotice" role="status" hidden></span>
+         <button id="editClips" class="mini-btn">Edit clips</button>
+         <span class="clipTools">
+          <button id="undoClip" title="Undo clip change">↶ Undo clip</button><button id="redoClip" title="Redo clip change">↷ Redo</button>
+          <label title="Move all of this actor’s voice lines and animation together"><input type="checkbox" id="linkActor">Link actor</label>
+          <label><input type="checkbox" id="magnet" checked>Snap</label>
+          <button id="zoomOut" title="Zoom out">−</button><button id="zoomRead" title="Fit scene">Fit</button><button id="zoomIn" title="Zoom in">+</button>
+         </span>
+         <button id="dockCompact" class="mini-btn" title="Minimize tracks · T">Compact</button>
+         <button id="keyDetails" class="mini-btn">Keyframes</button>
+         <button id="foldTimeline" class="mini-btn" title="Hide timeline">Hide ↓</button>
+        </div>
+        <div id="clipDock" hidden>
+          <div id="tracksArea" tabindex="0" aria-label="Actor clips">
+            <div id="tracksGrid">
+             <div class="rulerRow"><strong>TRACKS · 24 FPS</strong><div id="timeRuler"></div></div>
+             <div id="musicTrack" hidden><button class="trackName" id="editScore">♫ Music</button><div id="scoreRail"><button id="scoreClip" class="sceneClip"><span></span><i data-edge="start"></i><i data-edge="end"></i></button></div></div><div id="actorRows"></div><i id="clipNeedle"></i>
+            </div>
+          </div>
+          <div class="editRow" id="clipInspector">
+           <strong id="clipType"></strong><strong id="clipActor"></strong><select id="linePicker" aria-label="Select recording or motion"></select>
+           <button id="clipEarlier" title="Move one frame earlier">−1</button><button id="clipLater" title="Move one frame later">+1</button>
+           <label>Start <input type="number" id="clipStart" min="0" max="7199"></label>
+           <label>Length <input type="number" id="clipLength" min="1" max="7200"></label>
+           <output id="clipInfo"></output>
+           <button id="trimLeft" title="Start at playhead">Trim start</button>
+           <button id="trimRight" title="End after current frame">Trim end</button>
+           <button id="playClip" title="Play selected range · P">▶ Range</button>
+           <label title="Repeat the selected range"><input type="checkbox" id="repeatClip">Loop</label>
+           <button id="clipGap" title="Move to previous dialogue end or frame 0">Close gap</button>
+           <button id="clipReset" title="Restore full recording">Untrim</button>
+           <button id="motionReset" title="Restore animation across the entire scene">Full motion</button>
+           <span id="actionTools" hidden><button id="cutAction" title="Split action at playhead and choose another pose or motion">Split motion</button>
+            <button id="joinAction" title="Continue previous motion through this section">Join previous</button>
+            <strong id="currentAction"></strong> <span>Choose a pose or motion for this section</span></span>
+           <span id="soundOptions">
+            <input id="lineName" placeholder="Line name" aria-label="Recording label" title="Rename this recording" maxlength="100">
+            <button id="splitLine" title="Split at playhead">Split</button>
+            <button id="autoTrim" title="Remove quiet edges and keep one frame of padding. Keeps start position.">Trim quiet</button>
+            <button id="normalizeLine" title="Aim for 85% peak, up to double volume">Normalize</button>
+            <label>Level <input id="gain" type="number" min="0" max="200">%</label>
+            <label>Fade in <input id="fadeIn" type="number" min="0" title="Frames"></label>
+            <label>Out <input id="fadeOut" type="number" min="0" title="Frames"></label>
+            <label><input type="checkbox" id="silence">Mute audio</label>
+            <button id="duplicateLine" title="Repeat recording immediately after this one">Duplicate</button>
+            <select id="moveLineTo" aria-label="Move selected line to another actor"></select>
+            <button id="deleteLine" title="Remove selected recording and its lip keys">Remove line</button>
+           </span>
+          </div>
+        </div>
+        <div id="detailKeys"><canvas title="Drag a key on Selected to retime it · Alt + arrows jump between keys" id="lanes" height="94" aria-label="Audio waveform, automatic mouth keys and manual tracks"></canvas>
+        <div class="editRow">
+         <select id="channel" aria-label="Editing channel"></select>
+         <button class="mini-btn" id="insert">+ Key</button><button class="mini-btn" id="release">Return to base</button><button class="mini-btn" id="removeKey">Delete key</button>
+         <button class="mini-btn" id="undoKey">Undo key</button>
+         <label><input type="checkbox" id="mutePerformance">Mute agent</label>
+         <label><input type="checkbox" id="mute">Mute edits</label>
+         <label><input type="checkbox" id="muteSpeech">Mute lips</label>
+        </div>
+        </div>
+      </section>
+  </div>
+
+  <!-- NATIVE MODAL DIALOG FOR RUST JOINT QA TELEMETRY -->
+  <dialog id="exportsPanel" aria-labelledby="exportTitle" closedby="any">
+    <header><div><h2 id="exportTitle">Export</h2><p id="layerInfo"></p></div><form method="dialog"><button aria-label="Close export">×</button></form></header>
+    <div class="exportBody">
+      <h3>Full timeline</h3>
+      <button id="projectMovie"><i>MP4</i><span><b>Movie</b><small>Play or share the finished animation with its audio.</small></span></button>
+      <button id="renderFrames"><i>ZIP</i><span><b>PNG sequence</b><small>One finished image per frame, with the background.</small></span></button>
+      <button id="renderLayers"><i>ZIP</i><span><b>PNG sequences by layer</b><small>Transparent frames for each actor, plus a separate background and any foreground.</small></span></button>
+      <button id="exportScore" hidden><i>WAV</i><span><b>Music only</b><small>Applied stereo score with its accents, without actor dialogue or mix automation.</small></span></button>
+      <h3>Single images</h3>
+      <button id="saveScene"><i>PNG</i><span><b>Scene still</b><small id="sceneStillHint"></small></span></button>
+      <button id="btnExportPng"><i>PNG</i><span><b>Actor pose</b><small>Selected puppet at this instant on transparency, without the set.</small></span></button>
+      <button id="btnExportSheet"><i>PNG</i><span><b>Cycle sprite strip</b><small id="cycleHint"></small></span></button>
+      <h3>Editable project</h3>
+      <button id="exportJson"><i>JSON</i><span><b>Save project</b><small>Keep the timeline, cast references, audio and camera keys for later edits.</small></span></button>
+    </div>
+    <footer><p role="status" id="layerStatus"></p><a id="layerDownload" hidden download>Download ZIP</a></footer>
+  </dialog>
+  <dialog id="artistGuide" aria-labelledby="guideTitle" closedby="any"></dialog>
+  <dialog id="qaDialog" closedby="any" aria-labelledby="qaDialogTitle">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h1 id="qaDialogTitle">Joint checks and painted overlap</h1>
+        <form method="dialog">
+          <button value="close" class="mini-btn" autofocus>Close</button>
+        </form>
+      </div>
+      <div id="qaDialogBody" class="dialog-body">Running Rust validator...</div>
+    </div>
+  </dialog>
+
+  <dialog id="keysDialog"><div class="dialog-header"><h1>Scene shortcuts</h1><form method="dialog"><button class="mini-btn">Close</button></form></div>
+   <div class="dialog-body">
+   <p><b>Ctrl / Cmd + click cast</b> adds an actor. Select an actor in the stage or actor list. Tab cycles actors.</p>
+   <p><b>V</b> switches Work and Camera. <b>H</b> finds the actor. <b>A</b> fits all. Wheel zooms, middle drag pans. <b>F1</b> opens Help.</p>
+   <p><b>W</b> moves the actor. <b>S</b> scales by dragging up or down. <b>Q</b> edits joints. Drag the circle at the feet to move the root.</p>
+   <p><b>Arrows</b> nudge. <b>+ / −</b> change size. Hold Shift for larger steps. <b>F</b> flips. <b>Page Up / Down</b> change layer order.</p>
+        <p><b>Trim quiet</b> uses the waveform to trim quiet edges while keeping the clip at the same start. Normalize sets the peak level to 85%, capped at 200% gain.</p>
+     <p><b>Clips</b> · Drag purple motion or teal audio. Drag either end to trim. Shift bypasses snap. Click the ruler to scrub. Choose a line in the list to find short recordings.</p>
+     <p><b>Split motion</b> keeps the current action until you choose another motion or pose. Join previous removes the cut at the start of the current section. Motion edits move all attached keys together.</p>
+     <p><b>Link actor</b> moves the actor’s animation and all their dialogue together. The earliest clip stops at frame zero. Trims and Close gap affect one clip. Move line to… transfers the recording and lip keys to another actor.</p>
+     <p><b>Split</b> divides a recording at the playhead. Close gap moves it to the preceding line. Use Untrim to restore the full recording. Fade values are in frames. Ctrl + Z and Ctrl + Y undo and redo clip changes in clip mode.</p>
+<p><b>Alt + Left / Right</b> jumps to the previous or next actor key. Drag a marker on Selected to move a manual or root key.</p>
+   <p><b>G</b> toggles stage focus. <b>T</b> folds the tracks. <b>P</b> previews the selected range. Click the frame counter to type a frame number.</p>
+     <p><b>Space</b> plays or pauses. <b>, / .</b> step frames. Shift steps ten. Home and End jump to either end.</p>
+   <p><b>I</b> inserts a key. Delete removes it. Ctrl + Z undoes. Ctrl + S saves JSON. Root transforms key automatically.</p>
+   <p><b>B</b> browses sets. Use arrows then Enter. <b>[ / ]</b> cycle through the filtered backdrops.</p>
+   </div></dialog>
+  <dialog id="sets" aria-labelledby="setsTitle">
+    <div class="dialog-header"><h1 id="setsTitle">Backdrops · Use arrows to browse and Enter to apply</h1><form method="dialog"><button class="mini-btn">Close</button></form></div>
+    <div class="set-tools">
+      <select id="setIP" aria-label="Set library"><option value="">Both libraries</option><option value="VanTich">Vạn Tích</option><option value="MyLittleAsians">My Little Asians</option></select>
+      <select id="setGroup" aria-label="Set category"></select>
+      <input id="setSearch" type="search" placeholder="Search scenes" aria-label="Search scenes">
+      <span id="setStatus" role="status"></span>
+    </div>
+    <div id="setGrid"></div>
+  </dialog>
+  <div id="workspaceStatus" role="status" hidden></div><script type="module" src="/app.js"></script>
+</body>
+</html>

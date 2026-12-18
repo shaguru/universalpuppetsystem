@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "frames": 144,
+  "fps": 24,
+  "actors": [
+    {
+      "version": 1,
+      "frames": 144,
+      "fps": 24,
+      "base": {
+        "character": "06_chim_la",
+        "view": "three_quarter",
+        "flip": false,
+        "enable": [],
+        "cycle": "walk_happy",
+        "speed": 1.25
+      },
+      "tracks": {},
+      "speech": {},
+      "root": {
+        "x": {
+          "0": 520,
+          "143": 940
+        },
+        "y": {
+          "0": 285
+        },
+        "scale": {
+          "0": 0.215
+        }
+      }
+    },
+    {
+      "version": 1,
+      "frames": 144,
+      "fps": 24,
+      "base": {
+        "character": "56_voi_hai_ba_trung",
+        "view": "three_quarter",
+        "flip": false,
+        "enable": [],
+        "cycle": "walk_happy",
+        "speed": 0.68
+      },
+      "tracks": {},
+      "speech": {},
+      "root": {
+        "x": {
+          "0": 170,
+          "143": 512
+        },
+        "y": {
+          "0": 546
+        },
+        "scale": {
+          "0": 0.44
+        }
+      }
+    },
+    {
+      "version": 1,
+      "frames": 144,
+      "fps": 24,
+      "base": {
+        "character": "55_ngua_sat_giong",
+        "view": "three_quarter",
+        "flip": false,
+        "enable": [],
+        "cycle": "walk_happy",
+        "speed": 0.85
+      },
+      "tracks": {},
+      "speech": {},
+      "root": {
+        "x": {
+          "0": 628,
+          "143": 1028
+        },
+        "y": {
+          "0": 630
+        },
+        "scale": {
+          "0": 0.415
+        }
+      }
+    }
+  ],
+  "backdrop": "/backdrops/VanTich/01_Village_Hub_Daily_Life/003_Golden_Haystacks_Path.jpg",
+  "music": {
+    "mood": "village",
+    "key": 7,
+    "bpm": 120,
+    "seed": 83174,
+    "form": "theme",
+    "swing": 18,
+    "frames": 144,
+    "gain": 68
+  }
+}

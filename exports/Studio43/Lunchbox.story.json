@@ -1,0 +1,142 @@
+{
+  "reply": "Phat Wang races to the park hunting his missing lunch box. Detective Pip spots the answer strapped to Phat’s back, while Mama Wok enjoys her prank.",
+  "mood": "comedy",
+  "cast": [
+    {
+      "slug": "mla_01_phat_wang",
+      "name": "Phat Wang",
+      "engine": "VelvetVoice",
+      "voice": "Phat Wang",
+      "pitch": 0,
+      "speed": 1
+    },
+    {
+      "slug": "mla_s34_shady_trench_coat_guy",
+      "name": "Pip",
+      "parts": {
+        "head_base": "Round",
+        "hair_front": "Curly crop",
+        "eye": "Curious",
+        "brow": "Quirk",
+        "mouth": "Small grin",
+        "torso": "Chore coat",
+        "leg": "Chinos",
+        "foot": "Brogue",
+        "headgear": "Fedora",
+        "eyewear": "Round wire"
+      },
+      "colors": {
+        "torso": "#7833CC",
+        "headgear": "#492470",
+        "hair_front": "#542F21",
+        "leg": "#C5A477",
+        "foot": "#593A29"
+      },
+      "engine": "Paradee",
+      "voice": "am_puck",
+      "pitch": 2,
+      "speed": 1
+    },
+    {
+      "slug": "mla_10_mama_wok",
+      "name": "Mama Wok",
+      "engine": "VelvetVoice",
+      "voice": "Mama Wok",
+      "pitch": 0,
+      "speed": 1
+    }
+  ],
+  "shots": [
+    {
+      "actor": 0,
+      "with": [],
+      "set": 153,
+      "motion": "shock_panic",
+      "camera": "wide",
+      "seconds": 4,
+      "line": "My lunch box! It's gone!",
+      "beat": "Phat searches the sofa cushions in a panic.",
+      "effect": "Surprise"
+    },
+    {
+      "actor": 0,
+      "with": [],
+      "set": 153,
+      "motion": "act_double_take",
+      "camera": "close",
+      "seconds": 3,
+      "line": "Wait! I hear noodles!",
+      "beat": "A mysterious rattling sound follows his every move."
+    },
+    {
+      "actor": 0,
+      "with": [],
+      "set": 163,
+      "motion": "run_hero",
+      "camera": "follow",
+      "seconds": 4,
+      "line": "Come back, lunch!",
+      "beat": "Phat charges down the street, chasing the rattling sound.",
+      "effect": "Speed lines"
+    },
+    {
+      "actor": 0,
+      "with": [
+        1
+      ],
+      "set": 165,
+      "motion": "act_dash_and_brake",
+      "camera": "wide",
+      "seconds": 4,
+      "line": "Detective! Somebody stole my lunch!",
+      "beat": "Phat skids to a stop beside Pip at the park pond."
+    },
+    {
+      "actor": 1,
+      "with": [
+        0
+      ],
+      "set": 165,
+      "motion": "act_lean_closer",
+      "camera": "close",
+      "seconds": 4,
+      "line": "Interesting. The suspect moves exactly like you.",
+      "beat": "Pip peers around Phat through his round glasses."
+    },
+    {
+      "actor": 1,
+      "with": [
+        0
+      ],
+      "set": 165,
+      "motion": "act_give_directions",
+      "camera": "close",
+      "seconds": 3,
+      "line": "Look behind you!",
+      "beat": "Pip points over Phat's shoulder."
+    },
+    {
+      "actor": 0,
+      "with": [
+        1
+      ],
+      "set": 165,
+      "motion": "turnaround",
+      "camera": "wide",
+      "seconds": 4,
+      "line": "Mama taped it to my back?!",
+      "beat": "Phat spins around, revealing the missing lunch box taped to his back.",
+      "effect": "Lunch box"
+    },
+    {
+      "actor": 2,
+      "with": [],
+      "set": 154,
+      "motion": "act_laugh_out_loud",
+      "camera": "close",
+      "seconds": 4,
+      "line": "Ha ha ha! Lunch to go!",
+      "beat": "Smash cut to Mama Wok doubling over with laughter in the kitchen."
+    }
+  ]
+}
